@@ -82,6 +82,112 @@
       <div class="outer">
         <section id="main">
   
+    <article id="post-vue-firebase2" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2018/10/20/vue-firebase2/" class="article-date">
+  <time datetime="2018-10-20T05:20:24.000Z" itemprop="datePublished">2018-10-20</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2018/10/20/vue-firebase2/">번역 - Vue 2 + Firebase 인증 시스템을 사용하여 15분 안에 Vue 앱을 만드는 방법 2편</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h2 id="코드-작성하기"><a href="#코드-작성하기" class="headerlink" title="코드 작성하기!"></a>코드 작성하기!</h2><p><a href="https://tuhbm.github.io/2018/10/20/vue-firebase1/">지난 포스팅</a>에서 우리는 vue에 대해 알아보고 실습을 위한 이론 및 프로젝트를 생성해 보았습니다.<br>이번시간에는 코드를 작성하면서 vue-router 실습을 진행해 보겠습니다.</p>
+<h4 id="우리의-미래-App-아키텍처"><a href="#우리의-미래-App-아키텍처" class="headerlink" title="우리의 미래 App 아키텍처"></a>우리의 미래 App 아키텍처</h4><p>우리의 APP은 인증없이 접근 할 수 있는 2개의 View(로그인보기 및 가입보기)와 인증을 통해서만 접근 할 수 있는 1개의 뷰 View (Hello보기)로 총 3개의 View로 구성됩니다.<br><img src="https://tuhbm.github.io/images/vue-firebase/vue-firebase7.png" alt="APP의 View구성"></p>
+<p>로그인이 성공적으로 완료되거나 새 계정을 만든 후에는 앱의 인증 된 부분 Hello의 View로 리다이렉션됩니다.</p>
+<h2 id="스텝1-로그인과-회원가입"><a href="#스텝1-로그인과-회원가입" class="headerlink" title="스텝1. 로그인과 회원가입"></a>스텝1. 로그인과 회원가입</h2><h3 id="1-1-로그인-View"><a href="#1-1-로그인-View" class="headerlink" title="1-1 로그인 View"></a>1-1 로그인 View</h3><p>Login 컴포넌트를 만들어봅시다. src / components 아래에 Login이라는 새로운 Vue 구성 요소를 만듭니다.</p>
+<p>일단 컴포넌트는 단순히 제목, 두 개의 input 필드, 버튼 그리고 간단한 문장으로 구성됩니다.<br><img src="https://tuhbm.github.io/images/vue-firebase/vue-firebase8.png" alt="Login 컴포넌트"></p>
+<p>이제 컴포넌트가 생성되었습니다! 하지만이 새로운 컴포넌트를 우리 앱에 어떻게 보여 줄 수 있을까요?<br>음… 우리는 vue-router를 사용할것입니다. 기억하시나요? 우리는 Vue-cli로 앱을 초기 구성할때 이미 vue-router를 설치했습니다.</p>
+        
+          <p class="article-more-link">
+            <a href="/2018/10/20/vue-firebase2/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2018/10/20/vue-firebase2/" data-id="cmxfc5lgy023ztw0jd2893dbt" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2018/10/20/vue-firebase2/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/compontent/" rel="tag">compontent</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/history-mode/" rel="tag">history mode</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/to/" rel="tag">to</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/tutorial/" rel="tag">tutorial</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue/" rel="tag">vue</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-router/" rel="tag">vue-router</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-js/" rel="tag">vue.js</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8/" rel="tag">컴포넌트</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
+    <article id="post-vue-firebase1" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2018/10/20/vue-firebase1/" class="article-date">
+  <time datetime="2018-10-20T03:56:34.000Z" itemprop="datePublished">2018-10-20</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2018/10/20/vue-firebase1/">번역 - Vue 2 + Firebase 인증 시스템을 사용하여 15분 안에 Vue 앱을 만드는 방법 1편</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h1 id="Vue-2-Firebase-Firebase-인증-시스템을-사용하여-15분-안에-Vue-앱을-만드는-방법-2편"><a href="#Vue-2-Firebase-Firebase-인증-시스템을-사용하여-15분-안에-Vue-앱을-만드는-방법-2편" class="headerlink" title="Vue 2 + Firebase: Firebase 인증 시스템을 사용하여 15분 안에 Vue 앱을 만드는 방법 2편"></a>Vue 2 + Firebase: Firebase 인증 시스템을 사용하여 15분 안에 Vue 앱을 만드는 방법 2편</h1><p><img src="https://tuhbm.github.io/images/vue-firebase/vue-firebase1.png" alt="Vue &amp; Firebase"></p>
+<p>이 튜토리얼에서는 Vue 2, vue-router 사용 그리고 Firebase의 인증 시스템을 사용하여,<br>웹 어플리케이션을 신속하게 구축하는 방법을 알아봅니다.</p>
+<h2 id="Vue-js란-무엇인가"><a href="#Vue-js란-무엇인가" class="headerlink" title="Vue.js란 무엇인가?"></a>Vue.js란 무엇인가?</h2><p>다음은 놀랍고 가벼운 Javascript 프레임워크인 Vue.js의 개요입니다.</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">Vue는 사용자 인터페이스 구축을 위한 진보적인 프레임워크입니다. Vue는 타 다른 프레임 워크와 다르게 점진적으로 채택 가능하도록 설계되었습니다. 핵심 라이브러리는 &#x27;View&#x27; 단에만 초점을 맞추고 있으며, 다른 라이브러리 또는 기존 프로젝트와 통합하기가 매우 쉽습니다.</span><br><span class="line"></span><br><span class="line">vuejs 공식 문서: &lt;https://vuejs.org/v2/guide&gt;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+        
+          <p class="article-more-link">
+            <a href="/2018/10/20/vue-firebase1/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2018/10/20/vue-firebase1/" data-id="cmxfc5lgy023vtw0jdjsca3mc" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2018/10/20/vue-firebase1/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Vue-component/" rel="tag">Vue.component</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/npm-install/" rel="tag">npm install</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/npm-run-dev/" rel="tag">npm run dev</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/tutorial/" rel="tag">tutorial</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue/" rel="tag">vue</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-create/" rel="tag">vue create</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-init/" rel="tag">vue init</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-cli/" rel="tag">vue-cli</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-cli-3-0/" rel="tag">vue-cli 3.0</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-js/" rel="tag">vue.js</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
     <article id="post-seo1" class="article article-type-post" itemscope="" itemprop="blogPost">
   <div class="article-meta">
     <a href="/2018/09/29/seo1/" class="article-date">
@@ -118,7 +224,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/09/29/seo1/" data-id="cmxel1m7l01m70i0j4n38gfmg" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/09/29/seo1/" data-id="cmxfc5leb01mvtw0j8m3x3m2d" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/09/29/seo1/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -170,7 +276,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/08/20/algorithm/" data-id="cmxel1ltd001i0i0j6mbd3jyi" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/08/20/algorithm/" data-id="cmxfc5l800019tw0jhl1w2zfn" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/08/20/algorithm/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -223,7 +329,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/06/24/javaScope/" data-id="cmxel1lzo00ub0i0jf9830umb" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/06/24/javaScope/" data-id="cmxfc5lb100uhtw0jdd40as31" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/06/24/javaScope/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -276,7 +382,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/06/21/javaObjectOriented/" data-id="cmxel1lzn00u60i0j3gx7649x" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/06/21/javaObjectOriented/" data-id="cmxfc5lb000uctw0jevxv3p0q" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/06/21/javaObjectOriented/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -327,7 +433,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/06/14/javaDataType/" data-id="cmxel1lzl00tz0i0ja8m44vr1" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/06/14/javaDataType/" data-id="cmxfc5lb000u5tw0j1d2d1e4q" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/06/14/javaDataType/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -379,7 +485,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/06/13/javaNumberText/" data-id="cmxel1lzm00u30i0j15yuag12" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/06/13/javaNumberText/" data-id="cmxfc5lb000u9tw0jec65dh2v" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/06/13/javaNumberText/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -431,7 +537,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/06/11/startJava/" data-id="cmxel1m9r01t10i0jf4jj2bga" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/06/11/startJava/" data-id="cmxfc5lfg01tptw0jbwf91k7c" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/06/11/startJava/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -483,7 +589,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/04/12/javaBook/" data-id="cmxel1lzj00ts0i0j260v24ug" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/04/12/javaBook/" data-id="cmxfc5laz00u2tw0j43rn5gbq" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/04/12/javaBook/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -497,115 +603,11 @@
 
 
   
-    <article id="post-superClassAndSubClass" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2018/03/11/superClassAndSubClass/" class="article-date">
-  <time datetime="2018-03-11T04:30:13.000Z" itemprop="datePublished">2018-03-11</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC/">용어정리</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2018/03/11/superClassAndSubClass/">슈퍼클래스 와 서브클래스</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h2 id="용어정리"><a href="#용어정리" class="headerlink" title="용어정리"></a>용어정리</h2><p>이 카테고리는 비전공자로서 개발자로써 공부하며, 평소 이해하지 못한 단어를 제방식대로 정리하는 카테고리입니다.<br>제방식대로 풀어 쓴것이므로 오류가 있을 수 있습니다.<br>오류가 있을시 댓글로 남겨주시면 참고하도록 하겠습니다.</p>
-<hr>
-<h1 id="슈퍼클래스-superClass-와-서브클래스-subClass"><a href="#슈퍼클래스-superClass-와-서브클래스-subClass" class="headerlink" title="슈퍼클래스(superClass)와 서브클래스(subClass)"></a>슈퍼클래스(superClass)와 서브클래스(subClass)</h1><p>슈퍼클래스와 서브클래스는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://ko.wikipedia.org/wiki/%EC%83%81%EC%86%8D_(%EA%B0%9D%EC%B2%B4_%EC%A7%80%ED%96%A5_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D">상속</a>에서 나오는 개념입니다.<br>원래 상속에 대한 개념은 고급언어 Java의 개념입니다.<br>자바스크립트에서는 상속의 대한 개념이 적용이 되지 않고, 상속 비슷하게 만드는 개념인 <code>prototype</code>이 있습니다.</p>
-        
-          <p class="article-more-link">
-            <a href="/2018/03/11/superClassAndSubClass/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/03/11/superClassAndSubClass/" data-id="cmxel1ma801ud0i0jcsv05tvs" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2018/03/11/superClassAndSubClass/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/inherit/" rel="tag">inherit</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/prototype/" rel="tag">prototype</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/subClass/" rel="tag">subClass</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/superClass/" rel="tag">superClass</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EA%B0%9D%EC%B2%B4/" rel="tag">객체</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%83%81%EC%86%8D/" rel="tag">상속</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%84%9C%EB%B8%8C%ED%81%B4%EB%9E%98%EC%8A%A4/" rel="tag">서브클래스</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%8A%88%ED%8D%BC%ED%81%B4%EB%9E%98%EC%8A%A4/" rel="tag">슈퍼클래스</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%ED%81%B4%EB%9E%98%EC%8A%A4/" rel="tag">클래스</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85/" rel="tag">프로토타입</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-letAndConst" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2018/03/05/letAndConst/" class="article-date">
-  <time datetime="2018-03-05T13:32:46.000Z" itemprop="datePublished">2018-03-05</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2018/03/05/letAndConst/">let 과 const</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h1 id="let과-const"><a href="#let과-const" class="headerlink" title="let과 const"></a>let과 const</h1><p>과거 ES5이하에서는 변수를 선언할때 아래와 같은 방식을 사용하였다.</p>
-<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">var</span> a = <span class="number">1</span>;</span><br><span class="line"><span class="keyword">var</span> b = <span class="number">2</span>;</span><br><span class="line"><span class="keyword">var</span> c = a + b;</span><br></pre></td></tr></table></figure>
-<p>이러한 선언 방식은 javascript에게 유연함을 선물해 준 대신, 타언어를 공부한 많은 개발자들에게 혼란을 초래 했다.<br>2015년 ECMAscript2015 또는 ES6로 자바스크립트가 변화하면서, 많은 혼란을 조금을 달래줄 수 있었다.</p>
-<p>오늘은 ES6의 변수 선언방식인 <code>let</code>과 <code>const</code>에 대해 알아보겠다.<br>과거 javascript의 변수를 <code>var</code>로 선언하였을때 함수스코프, 호이스팅 등 많은 자유로움으로 인해 작은 문제가 큰문제로 발생하는 경우가 많았다.</p>
-<p>ES6의 변수 선언방식인 <code>let</code>과 <code>const</code>는 <em>block-scope</em>로 스코프범위를 일반적인 다른 언어들과 맞추었다.<br>예를 들어보자.</p>
-        
-          <p class="article-more-link">
-            <a href="/2018/03/05/letAndConst/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/03/05/letAndConst/" data-id="cmxel1m1w012a0i0j5kx9e6i9" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2018/03/05/letAndConst/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/ES6/" rel="tag">ES6</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/const/" rel="tag">const</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/let/" rel="tag">let</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/scope/" rel="tag">scope</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/var/" rel="tag">var</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
 
 
   <nav id="page-nav">
     
-    <a class="extend prev" rel="prev" href="/page/85/">&lt; 이전</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/84/">84</a><a class="page-number" href="/page/85/">85</a><span class="page-number current">86</span><a class="page-number" href="/page/87/">87</a><a class="page-number" href="/page/88/">88</a><a class="page-number" href="/page/89/">89</a><a class="extend next" rel="next" href="/page/87/">다음 &gt;</a>
+    <a class="extend prev" rel="prev" href="/page/85/">&lt; 이전</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/84/">84</a><a class="page-number" href="/page/85/">85</a><span class="page-number current">86</span><a class="page-number" href="/page/87/">87</a><a class="page-number" href="/page/88/">88</a><span class="space">&hellip;</span><a class="page-number" href="/page/90/">90</a><a class="extend next" rel="next" href="/page/87/">다음 &gt;</a>
   </nav>
 
 </section>
@@ -760,6 +762,14 @@
       <ul>
         
           <li>
+            <a href="/2026/12/09/repairableAppliancesKoreanEcoDesign2027/">가전 수리 쉬워지나, 한국형 에코디자인 제품기준</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/09/overseasStockCapitalGainsTaxYearEnd2026/">해외주식 양도세 250만 원 공제, 12월 안에 점검할 것</a>
+          </li>
+        
+          <li>
             <a href="/2026/12/08/ruralBasicIncome36CountiesMonthly150kEligibility/">농어촌 기본소득 36개 군 확대, 월 15만 원 받는 조건</a>
           </li>
         
@@ -769,14 +779,6 @@
         
           <li>
             <a href="/2026/12/07/yearEndTaxSettlementLastMinute2026/">연말정산 막판 절세, 12월 31일까지 할 일 3가지</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/04/ott914PercentShortFormDailyContentSurvey/">OTT 이용률 91.4%, 숏폼은 거의 매일 본다 — 2026 콘텐츠 이용행태 조사, AI 제작 숏폼 시청 경험 74.5%</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/04/avengersDoomsdayPresale250kDune3/">어벤져스 둠스데이, 예매 17시간 만에 25만 명 돌파 — 같은 날 개봉하는 듄 파트3도 17만 명, 16일 대작 맞대결</a>
           </li>
         
       </ul>

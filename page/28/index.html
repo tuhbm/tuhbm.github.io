@@ -82,6 +82,115 @@
       <div class="outer">
         <section id="main">
   
+    <article id="post-markdownBoldBroken" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2026/10/30/markdownBoldBroken/" class="article-date">
+  <time datetime="2026-10-30T00:18:00.000Z" itemprop="datePublished">2026-10-30</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/%EA%B8%B0%ED%83%80/">기타</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2026/10/30/markdownBoldBroken/">마크다운 볼드(**)가 그대로 노출될 때, 원인은 한글 조사였다</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h2 id="별표가-화면에-그대로-보인다"><a href="#별표가-화면에-그대로-보인다" class="headerlink" title="별표가 화면에 그대로 보인다"></a>별표가 화면에 그대로 보인다</h2><p>블로그 글을 올리고 나서 확인하는데 이상한 데가 있었다. 분명 굵게 쓴 부분인데 화면에는 이렇게 나왔다.</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">금리가 **9%**로 확정됐다</span><br></pre></td></tr></table></figure>
+
+<p>볼드가 적용되지 않고 별표 네 개가 글자 그대로 남아 있었다. 같은 글의 다른 볼드는 멀쩡해서 더 헷갈렸다. 비교해 보니 깨진 곳에는 공통점이 있었다.</p>
+<ul>
+<li>닫는 <code>**</code> 바로 앞이 <code>%</code>, 따옴표, 괄호 같은 <strong>문장부호</strong>이고</li>
+<li>바로 뒤에 <code>로</code>, <code>를</code>, <code>이</code> 같은 <strong>한글 조사</strong>가 붙어 있었다</li>
+</ul>
+        
+          <p class="article-more-link">
+            <a href="/2026/10/30/markdownBoldBroken/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2026/10/30/markdownBoldBroken/" data-id="cmxfc5lby014ftw0jamild7dq" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2026/10/30/markdownBoldBroken/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/CommonMark/" rel="tag">CommonMark</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Hexo/" rel="tag">Hexo</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/marked/" rel="tag">marked</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4/" rel="tag">마크다운</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B3%BC%EB%93%9C/" rel="tag">볼드</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
+    <article id="post-hexoYamlFrontMatterPitfalls" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2026/10/30/hexoYamlFrontMatterPitfalls/" class="article-date">
+  <time datetime="2026-10-30T00:17:00.000Z" itemprop="datePublished">2026-10-30</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/%EA%B8%B0%ED%83%80/">기타</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2026/10/30/hexoYamlFrontMatterPitfalls/">Hexo 머리말(front-matter) YAML 때문에 글 한 편이 사라진 날</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h2 id="10편을-썼는데-9편만-나왔다"><a href="#10편을-썼는데-9편만-나왔다" class="headerlink" title="10편을 썼는데 9편만 나왔다"></a>10편을 썼는데 9편만 나왔다</h2><p>하루에 글 10편을 올리는 날이었다. 로컬에서 빌드하고 나서 습관처럼 오늘 날짜 폴더의 글 수를 셌는데 9개였다. 에러 메시지는 분명 떴는데 빌드는 끝까지 돌아서, 그냥 지나치면 한 편이 빠진 채로 푸시할 뻔했다.</p>
+<p>로그를 올려 보니 이랬다.</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">ERROR &#123;</span><br><span class="line">  err: YAMLException: bad indentation of a mapping entry (4:22)</span><br></pre></td></tr></table></figure>
+
+<p>Hexo는 글 하나의 머리말이 YAML로 읽히지 않아도 <strong>프로세스를 멈추지 않고 그 글만 건너뛴다.</strong> 그래서 빌드 성공처럼 보이는 게 함정이다.</p>
+        
+          <p class="article-more-link">
+            <a href="/2026/10/30/hexoYamlFrontMatterPitfalls/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2026/10/30/hexoYamlFrontMatterPitfalls/" data-id="cmxfc5la100n6tw0jcf3zeju9" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2026/10/30/hexoYamlFrontMatterPitfalls/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Hexo/" rel="tag">Hexo</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/YAML/" rel="tag">YAML</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/front-matter/" rel="tag">front-matter</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/js-yaml/" rel="tag">js-yaml</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B9%8C%EB%93%9C%EC%98%A4%EB%A5%98/" rel="tag">빌드오류</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
     <article id="post-sitemapLastmodFix" class="article article-type-post" itemscope="" itemprop="blogPost">
   <div class="article-meta">
     <a href="/2026/10/30/sitemapLastmodFix/" class="article-date">
@@ -118,7 +227,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/sitemapLastmodFix/" data-id="cmxel1m8v01qf0i0jbcflhws8" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/sitemapLastmodFix/" data-id="cmxfc5lf201qstw0j7h3hcs7x" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/sitemapLastmodFix/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -167,7 +276,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/hexoScheduledPublish/" data-id="cmxel1lxw00mv0i0j75kd3n1t" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/hexoScheduledPublish/" data-id="cmxfc5la100n3tw0j8xtdfypv" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/hexoScheduledPublish/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -221,7 +330,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/iphoneDuoDefects/" data-id="cmxel1lyw00r10i0j9vy39san" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/iphoneDuoDefects/" data-id="cmxfc5laf00r4tw0j263w8mr9" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/iphoneDuoDefects/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -275,7 +384,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/gyeongbokgungAdmissionDebate/" data-id="cmxel1lxn00ln0i0j6naq3gr2" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/gyeongbokgungAdmissionDebate/" data-id="cmxfc5l9x00lutw0j6r2h7chm" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/gyeongbokgungAdmissionDebate/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -329,7 +438,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/nvidiaChinaSpyReport/" data-id="cmxel1m4n01b10i0j1vt06k3b" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/nvidiaChinaSpyReport/" data-id="cmxfc5lcq01b3tw0j39f7bffp" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/nvidiaChinaSpyReport/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -383,7 +492,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/fedHoldAlphabetEarnings/" data-id="cmxel1lwu00hh0i0j7c427iwg" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/fedHoldAlphabetEarnings/" data-id="cmxfc5l9l00hptw0jfmxz7e7x" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/fedHoldAlphabetEarnings/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -437,7 +546,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/ajouHospitalSearchBacklash/" data-id="cmxel1ltc001b0i0j1zq7btrl" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/ajouHospitalSearchBacklash/" data-id="cmxfc5l81001btw0j9l6q2fff" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/ajouHospitalSearchBacklash/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -491,7 +600,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/industrialOutputTripleRise/" data-id="cmxel1lym00q40i0j8jgxhjiv" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/industrialOutputTripleRise/" data-id="cmxfc5lac00qdtw0j6miq4d4u" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/industrialOutputTripleRise/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -505,119 +614,11 @@
 
 
   
-    <article id="post-seoulAptPrice90Weeks" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2026/10/30/seoulAptPrice90Weeks/" class="article-date">
-  <time datetime="2026-10-30T00:03:00.000Z" itemprop="datePublished">2026-10-30</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/">브리핑</a>►<a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/">경제</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2026/10/30/seoulAptPrice90Weeks/">서울 아파트값 90주 연속 상승, 신규택지 7만 6700가구에 서울은 1000가구뿐 — 풍선효과 우려</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p><img src="https://tuhbm.github.io/images/normal/seoulAptPrice90Weeks.png" alt="서울 아파트값 상승을 나타낸 이미지"></p>
-<h2 id="한눈에-요약"><a href="#한눈에-요약" class="headerlink" title="한눈에 요약"></a>한눈에 요약</h2><ul>
-<li><strong>무슨 일?</strong> 주간 아파트 가격 동향에서 서울 아파트값이 90주 연속 올랐고, 정부는 29일 신규 주택공급 후보지를 발표했습니다. YTN 방송에서 주원 현대경제연구원 연구본부장이 시장 상황과 대책을 설명했습니다.</li>
-<li><strong>왜 중요?</strong> 이번 공급 대책은 6곳 7만 6700가구인데 서울은 강서구 염창동 1000가구뿐이고 나머지 7만 5700가구는 경기도입니다.</li>
-<li><strong>핵심 흐름</strong>: 강남구는 낙폭이 커졌지만 성북 주간 0.39%, 서대문 0.36% 등 서울 다른 지역과 경기도 오름폭이 만만치 않고 전셋값 불안도 큽니다.</li>
-</ul>
-        
-          <p class="article-more-link">
-            <a href="/2026/10/30/seoulAptPrice90Weeks/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/seoulAptPrice90Weeks/" data-id="cmxel1m7t01mu0i0jbu3v6tyo" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2026/10/30/seoulAptPrice90Weeks/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B6%80%EB%8F%99%EC%82%B0/" rel="tag">부동산</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%84%9C%EC%9A%B8/" rel="tag">서울</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%8B%A0%EA%B7%9C%ED%83%9D%EC%A7%80/" rel="tag">신규택지</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92/" rel="tag">아파트값</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%A0%84%EC%84%B8/" rel="tag">전세</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-samsungQ3Operating100T" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2026/10/30/samsungQ3Operating100T/" class="article-date">
-  <time datetime="2026-10-30T00:02:00.000Z" itemprop="datePublished">2026-10-30</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/">브리핑</a>►<a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/">경제</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2026/10/30/samsungQ3Operating100T/">삼성전자 글로벌 테크 기업 최초 분기 영업이익 100조 돌파 — 반도체 부문 106조 5000억, 창립 57주년 &#34;기술 경쟁력 회복 아직&#34;</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p><img src="https://tuhbm.github.io/images/normal/samsungQ3Operating100T.png" alt="삼성전자 영업이익을 나타낸 이미지"></p>
-<h2 id="한눈에-요약"><a href="#한눈에-요약" class="headerlink" title="한눈에 요약"></a>한눈에 요약</h2><ul>
-<li><strong>무슨 일?</strong> 삼성전자 경영진이 글로벌 테크 기업 최초로 분기 영업이익 100조 원을 돌파한 성과에도 기술·품질 경쟁력 강화를 주문했습니다. 30일 창립 57주년 기념사에서입니다.</li>
-<li><strong>왜 중요?</strong> 삼성전자 반도체(DS) 부문은 올해 3분기 매출 147조 1000억 원, 영업이익 106조 5000억 원으로 역대 최대 실적을 냈습니다. 하지만 전영현 부회장은 기술 경쟁력이 충분히 회복됐다고 보기는 어렵다고 말했습니다.</li>
-<li><strong>핵심 숫자</strong>: 3분기 DS 부문 영업이익 106.5조 원, 창립 57주년, 별도 기념식 없이 기념사로 대체.</li>
-</ul>
-        
-          <p class="article-more-link">
-            <a href="/2026/10/30/samsungQ3Operating100T/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/samsungQ3Operating100T/" data-id="cmxel1m7201kg0i0ja9h6gmoj" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2026/10/30/samsungQ3Operating100T/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/HBM/" rel="tag">HBM</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B0%98%EB%8F%84%EC%B2%B4/" rel="tag">반도체</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90/" rel="tag">삼성전자</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%98%81%EC%97%85%EC%9D%B4%EC%9D%B5/" rel="tag">영업이익</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%B0%BD%EB%A6%BD%EA%B8%B0%EB%85%90/" rel="tag">창립기념</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
 
 
   <nav id="page-nav">
     
-    <a class="extend prev" rel="prev" href="/page/27/">&lt; 이전</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/26/">26</a><a class="page-number" href="/page/27/">27</a><span class="page-number current">28</span><a class="page-number" href="/page/29/">29</a><a class="page-number" href="/page/30/">30</a><span class="space">&hellip;</span><a class="page-number" href="/page/89/">89</a><a class="extend next" rel="next" href="/page/29/">다음 &gt;</a>
+    <a class="extend prev" rel="prev" href="/page/27/">&lt; 이전</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/26/">26</a><a class="page-number" href="/page/27/">27</a><span class="page-number current">28</span><a class="page-number" href="/page/29/">29</a><a class="page-number" href="/page/30/">30</a><span class="space">&hellip;</span><a class="page-number" href="/page/90/">90</a><a class="extend next" rel="next" href="/page/29/">다음 &gt;</a>
   </nav>
 
 </section>
@@ -772,6 +773,14 @@
       <ul>
         
           <li>
+            <a href="/2026/12/09/repairableAppliancesKoreanEcoDesign2027/">가전 수리 쉬워지나, 한국형 에코디자인 제품기준</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/09/overseasStockCapitalGainsTaxYearEnd2026/">해외주식 양도세 250만 원 공제, 12월 안에 점검할 것</a>
+          </li>
+        
+          <li>
             <a href="/2026/12/08/ruralBasicIncome36CountiesMonthly150kEligibility/">농어촌 기본소득 36개 군 확대, 월 15만 원 받는 조건</a>
           </li>
         
@@ -781,14 +790,6 @@
         
           <li>
             <a href="/2026/12/07/yearEndTaxSettlementLastMinute2026/">연말정산 막판 절세, 12월 31일까지 할 일 3가지</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/04/ott914PercentShortFormDailyContentSurvey/">OTT 이용률 91.4%, 숏폼은 거의 매일 본다 — 2026 콘텐츠 이용행태 조사, AI 제작 숏폼 시청 경험 74.5%</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/04/avengersDoomsdayPresale250kDune3/">어벤져스 둠스데이, 예매 17시간 만에 25만 명 돌파 — 같은 날 개봉하는 듄 파트3도 17만 명, 16일 대작 맞대결</a>
           </li>
         
       </ul>

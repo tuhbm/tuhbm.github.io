@@ -82,6 +82,110 @@
       <div class="outer">
         <section id="main">
   
+    <article id="post-sass2" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2018/01/24/sass2/" class="article-date">
+  <time datetime="2018-01-24T11:01:13.000Z" itemprop="datePublished">2018-01-24</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/HTML%C2%B7CSS/">HTML·CSS</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2018/01/24/sass2/">SASS에 대해 알아보자2</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h1 id="SASS"><a href="#SASS" class="headerlink" title="SASS"></a>SASS</h1><p><code>SASS를 통칭 사스 라고 표기하겠습니다.</code><br><a href="https://tuhbm.github.io/2018/01/24/sass1/">지난 포스팅</a>을 통해 SASS의 확장자가 최종적으로 <code>.scss</code>로 확정되었다고 말씀드렸습니다.<br>이번 포스팅부터는 사스의 문법에 대해 알아보겠습니다.</p>
+<h2 id="변수사용"><a href="#변수사용" class="headerlink" title="변수사용"></a>변수사용</h2><p>변수를 사용하므로써, 한번의 변경으로 사용한 모든 변수의 값을 바꿀 수 있는 효율적인 방법이라고 말씀드렸었습니다.<br>변수를 <code>키</code>와<code>값</code>으로 표현해 보겠습니다.</p>
+<figure class="highlight scss"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">$normalFontSize</span>: <span class="number">14px</span>;</span><br></pre></td></tr></table></figure>
+        
+          <p class="article-more-link">
+            <a href="/2018/01/24/sass2/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2018/01/24/sass2/" data-id="cmxfc5le201lbtw0jamyf01gy" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2018/01/24/sass2/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/include/" rel="tag">include</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/mixin/" rel="tag">mixin</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/sass/" rel="tag">sass</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/scss/" rel="tag">scss</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B3%80%EC%88%98/" rel="tag">변수</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%82%AC%EC%8A%A4/" rel="tag">사스</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
+    <article id="post-sass1" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2018/01/24/sass1/" class="article-date">
+  <time datetime="2018-01-24T07:12:13.000Z" itemprop="datePublished">2018-01-24</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/HTML%C2%B7CSS/">HTML·CSS</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2018/01/24/sass1/">SASS에 대해 알아보자1</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h1 id="SASS"><a href="#SASS" class="headerlink" title="SASS"></a>SASS</h1><p><code>SASS를 통칭 사스 라고 표기하겠습니다.</code><br>금일은 사스에 대해 알아보겠습니다.<br>우선 컴파일 하는 방법에 대해 지난번 포스팅한 것이 있는데요.</p>
+<blockquote>
+<p><strong>1. <a href="https://tuhbm.github.io/2017/07/17/sass-compile/">scout앱 사용하여 컴파일하기</a> (지난번 포스팅내용입니다.)</strong><br><strong>2. <a target="_blank" rel="external nofollow noopener noreferrer" href="https://velopert.com/1712">Ruby를 설치해 Cli를 통해 컴파일하기</a></strong><br><strong>3. <a target="_blank" rel="external nofollow noopener noreferrer" href="http://webclub.tistory.com/470">gulp등 Task runner(또는 webpack같은 빌드도구)이용하여 컴파일하기</a></strong><br><strong>4. <a target="_blank" rel="external nofollow noopener noreferrer" href="https://prepros.io/">prepros</a> 또는 <a target="_blank" rel="external nofollow noopener noreferrer" href="http://koala-app.com/">kolal</a>등의 앱사용하기</strong></p>
+</blockquote>
+<p>사스는 이렇게 컴파일 하시면 되겠구요.</p>
+        
+          <p class="article-more-link">
+            <a href="/2018/01/24/sass1/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2018/01/24/sass1/" data-id="cmxfc5le101l4tw0jhmcz9s2x" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2018/01/24/sass1/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/compile/" rel="tag">compile</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/processors/" rel="tag">processors</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/sass/" rel="tag">sass</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/scss/" rel="tag">scss</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%82%AC%EC%8A%A4/" rel="tag">사스</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%A0%84%EC%B2%98%EB%A6%AC%EA%B8%B0/" rel="tag">전처리기</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
     <article id="post-sideEffect" class="article article-type-post" itemscope="" itemprop="blogPost">
   <div class="article-meta">
     <a href="/2018/01/22/sideEffect/" class="article-date">
@@ -119,7 +223,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/01/22/sideEffect/" data-id="cmxel1m8k01pj0i0j84s42lmm" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/01/22/sideEffect/" data-id="cmxfc5ley01pxtw0jghk4a0q5" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/01/22/sideEffect/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -168,7 +272,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/01/21/vanillaJS/" data-id="cmxel1mdf022t0i0jdxcw3a56" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/01/21/vanillaJS/" data-id="cmxfc5lgv023atw0j0pzad283" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/01/21/vanillaJS/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -217,7 +321,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/01/17/bye2017/" data-id="cmxel1lv8008m0i0j867w1so8" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/01/17/bye2017/" data-id="cmxfc5l8s008ptw0jbii99htb" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/01/17/bye2017/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -268,7 +372,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2017/09/20/vue4/" data-id="cmxel1mdy02430i0j89397fss" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2017/09/20/vue4/" data-id="cmxfc5lh2024ntw0jhit9hfxh" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2017/09/20/vue4/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -320,7 +424,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2017/09/19/vue3/" data-id="cmxel1mdz02470i0j7iq8fk0n" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2017/09/19/vue3/" data-id="cmxfc5lh1024htw0jakt3ac3b" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2017/09/19/vue3/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -372,7 +476,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2017/09/18/vue2/" data-id="cmxel1mdx02400i0j780p84j7" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2017/09/18/vue2/" data-id="cmxfc5lh2024ktw0jfijsg5sa" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2017/09/18/vue2/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -424,7 +528,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2017/09/15/vue1/" data-id="cmxel1mdu023t0i0jb4rtacvq" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2017/09/15/vue1/" data-id="cmxfc5lh1024dtw0jeoiz6017" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2017/09/15/vue1/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -475,7 +579,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2017/09/08/OSI7/" data-id="cmxel1lsx00060i0j2p7n7zdp" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2017/09/08/OSI7/" data-id="cmxfc5l7r0002tw0j4ahc6ryn" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2017/09/08/OSI7/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -489,111 +593,11 @@
 
 
   
-    <article id="post-component" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2017/09/06/component/" class="article-date">
-  <time datetime="2017-09-06T09:04:01.000Z" itemprop="datePublished">2017-09-06</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC/">용어정리</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2017/09/06/component/">Component</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h2 id="용어정리"><a href="#용어정리" class="headerlink" title="용어정리"></a>용어정리</h2><p>이 카테고리는 비전공자로서 개발자로써 공부하며, 평소 이해하지 못한 단어를 제방식대로 정리하는 카테고리입니다.<br>제방식대로 풀어 쓴것이므로 오류가 있을 수 있습니다.<br>오류가 있을시 댓글로 남겨주시면 참고하도록 하겠습니다.</p>
-<hr>
-<p>컴포넌트란 무엇인가?<br>쉬운듯 하나 어려운 IT언어…<br>금일은 컴포넌트단위.. 컴포넌트수정..등 컴포넌트에 대해 알아보겠습니다.</p>
-        
-          <p class="article-more-link">
-            <a href="/2017/09/06/component/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2017/09/06/component/" data-id="cmxel1lvq00bh0i0jftjr55mo" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2017/09/06/component/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Component/" rel="tag">Component</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8/" rel="tag">컴포넌트</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-doctype" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2017/08/21/doctype/" class="article-date">
-  <time datetime="2017-08-21T08:03:11.000Z" itemprop="datePublished">2017-08-21</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/HTML%C2%B7CSS/">HTML·CSS</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2017/08/21/doctype/">doctype이란 무엇인가?</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h1 id="doctype이란-무엇인가"><a href="#doctype이란-무엇인가" class="headerlink" title="doctype이란 무엇인가?"></a>doctype이란 무엇인가?</h1><p>DOCTYPE이란 무엇인가. 흔히들 줄여말해 DTD라고 불리운다.<br>DTD는 Document Type Definition의 약자이다. 즉, 문서형식을 정의해주는 것이다.<br>HTML이 어떤 버전으로 작성되었는지 미리 선언해,웹브라우저가 내용을 올바로 표시할 수 있도록 해주는 것이 DTD입니다.</p>
-        
-          <p class="article-more-link">
-            <a href="/2017/08/21/doctype/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2017/08/21/doctype/" data-id="cmxel1lwa00eg0i0j7w9nc5vk" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2017/08/21/doctype/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/DTD/" rel="tag">DTD</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/doc/" rel="tag">doc</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/html/" rel="tag">html</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/html-doctype/" rel="tag">html doctype</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
 
 
   <nav id="page-nav">
     
-    <a class="extend prev" rel="prev" href="/page/87/">&lt; 이전</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/86/">86</a><a class="page-number" href="/page/87/">87</a><span class="page-number current">88</span><a class="page-number" href="/page/89/">89</a><a class="extend next" rel="next" href="/page/89/">다음 &gt;</a>
+    <a class="extend prev" rel="prev" href="/page/87/">&lt; 이전</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/86/">86</a><a class="page-number" href="/page/87/">87</a><span class="page-number current">88</span><a class="page-number" href="/page/89/">89</a><a class="page-number" href="/page/90/">90</a><a class="extend next" rel="next" href="/page/89/">다음 &gt;</a>
   </nav>
 
 </section>
@@ -748,6 +752,14 @@
       <ul>
         
           <li>
+            <a href="/2026/12/09/repairableAppliancesKoreanEcoDesign2027/">가전 수리 쉬워지나, 한국형 에코디자인 제품기준</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/09/overseasStockCapitalGainsTaxYearEnd2026/">해외주식 양도세 250만 원 공제, 12월 안에 점검할 것</a>
+          </li>
+        
+          <li>
             <a href="/2026/12/08/ruralBasicIncome36CountiesMonthly150kEligibility/">농어촌 기본소득 36개 군 확대, 월 15만 원 받는 조건</a>
           </li>
         
@@ -757,14 +769,6 @@
         
           <li>
             <a href="/2026/12/07/yearEndTaxSettlementLastMinute2026/">연말정산 막판 절세, 12월 31일까지 할 일 3가지</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/04/ott914PercentShortFormDailyContentSurvey/">OTT 이용률 91.4%, 숏폼은 거의 매일 본다 — 2026 콘텐츠 이용행태 조사, AI 제작 숏폼 시청 경험 74.5%</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/04/avengersDoomsdayPresale250kDune3/">어벤져스 둠스데이, 예매 17시간 만에 25만 명 돌파 — 같은 날 개봉하는 듄 파트3도 17만 명, 16일 대작 맞대결</a>
           </li>
         
       </ul>
