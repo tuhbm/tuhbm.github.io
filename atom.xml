@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-10T23:10:00.000Z</updated>
+  <updated>2026-12-10T23:20:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>연말정산 환급일과 추가납부 분납, 정산 후 할 일</title>
+    <link href="https://tuhbm.github.io/2026/12/11/yearEndTaxRefundAdditionalPaymentGuide2027/"/>
+    <id>https://tuhbm.github.io/2026/12/11/yearEndTaxRefundAdditionalPaymentGuide2027/</id>
+    <published>2026-12-10T23:20:00.000Z</published>
+    <updated>2026-12-10T23:20:00.000Z</updated>
+    
+    <summary type="html">
+    
+      연말정산 결과는 2월분 급여에 반영되고, 추가납부가 10만원을 넘으면 4월분까지 나눠 낼 수 있습니다. 놓친 공제를 되찾는 방법도 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
+    
+    
+      <category term="직장인" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%9E%A5%EC%9D%B8/"/>
+    
+      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
+    
+      <category term="세금" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EA%B8%88/"/>
+    
+  </entry>
   
   <entry>
     <title>단기 육아휴직, 겨울방학 신청 조건과 급여</title>
@@ -535,34 +561,6 @@
       <category term="AI" scheme="https://tuhbm.github.io/tags/AI/"/>
     
       <category term="부자" scheme="https://tuhbm.github.io/tags/%EB%B6%80%EC%9E%90/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>엔·원 환율 19년 만에 최저 — 100엔당 820원선 위협, iM증권 &quot;800원도 위협할 수 있다&quot;</title>
-    <link href="https://tuhbm.github.io/2026/12/04/yenWonRate19YearLow800Warning/"/>
-    <id>https://tuhbm.github.io/2026/12/04/yenWonRate19YearLow800Warning/</id>
-    <published>2026-12-03T22:53:00.000Z</published>
-    <updated>2026-12-03T22:53:00.000Z</updated>
-    
-    <summary type="html">
-    
-      100엔당 엔·원 환율이 820원선을 위협하며 19년 만에 최저치로 떨어졌습니다. 반도체 수출 호조에 따른 칩 달러 시대와 미·일 통화정책 차이가 배경이라는 iM증권 보고서를 조선비즈 보도로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
-    
-    
-      <category term="투자" scheme="https://tuhbm.github.io/tags/%ED%88%AC%EC%9E%90/"/>
-    
-      <category term="일본" scheme="https://tuhbm.github.io/tags/%EC%9D%BC%EB%B3%B8/"/>
-    
-      <category term="반도체" scheme="https://tuhbm.github.io/tags/%EB%B0%98%EB%8F%84%EC%B2%B4/"/>
-    
-      <category term="환율" scheme="https://tuhbm.github.io/tags/%ED%99%98%EC%9C%A8/"/>
     
   </entry>
   
