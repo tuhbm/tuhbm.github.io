@@ -44,6 +44,9 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.md'))) {
   const noCode = body.replace(/```[\s\S]*?```/g, '').replace(/`[^`]*`/g, '');
   const m = noCode.match(/\*\*[^*\n]*[%"')\]”’]\*\*[가-힣]/g);
   if (m) problems.push('볼드 경계 위험: ' + m[0]);
+  // '~'가 한 문단(표는 한 칸)에 두 번 이상 있으면 marked가 취소선으로 바꾼다
+  const tl = body.split(/\n|\|/).find(s => (s.replace(/\]\([^)]*\)/g, '').match(/(?<!\\)~/g) || []).length >= 2);
+  if (tl) problems.push('물결표 취소선 위험: ' + tl.trim().slice(0, 40));
 
   if (problems.length) { bad++; console.log('✗', slug, '→', problems.join(' / ')); }
   else console.log('✓', slug, chars + '자');
