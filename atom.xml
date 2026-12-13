@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-10T23:20:00.000Z</updated>
+  <updated>2026-12-13T23:00:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>2027 국민연금 보험료 10%, 월급별 인상액</title>
+    <link href="https://tuhbm.github.io/2026/12/14/nationalPensionRate10Percent2027Salary/"/>
+    <id>https://tuhbm.github.io/2026/12/14/nationalPensionRate10Percent2027Salary/</id>
+    <published>2026-12-13T23:00:00.000Z</published>
+    <updated>2026-12-13T23:00:00.000Z</updated>
+    
+    <summary type="html">
+    
+      2027년 1월부터 국민연금 보험료율이 10%로 오릅니다. 월급 300만원 직장인의 본인 부담은 월 15만원으로, 올해보다 7500원 늘어납니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
+    
+    
+      <category term="직장인" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%9E%A5%EC%9D%B8/"/>
+    
+      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
+    
+      <category term="국민연금" scheme="https://tuhbm.github.io/tags/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88/"/>
+    
+  </entry>
   
   <entry>
     <title>연말정산 환급일과 추가납부 분납, 정산 후 할 일</title>
@@ -533,34 +559,6 @@
       <category term="수능" scheme="https://tuhbm.github.io/tags/%EC%88%98%EB%8A%A5/"/>
     
       <category term="예산" scheme="https://tuhbm.github.io/tags/%EC%98%88%EC%82%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>한국 억만장자 52명, 1년 새 68% 급증 — UBS 2026 억만장자 리포트, 전 세계 처음 3000명 넘었다</title>
-    <link href="https://tuhbm.github.io/2026/12/04/ubsBillionairesKorea52Up68Percent/"/>
-    <id>https://tuhbm.github.io/2026/12/04/ubsBillionairesKorea52Up68Percent/</id>
-    <published>2026-12-03T22:56:00.000Z</published>
-    <updated>2026-12-03T22:56:00.000Z</updated>
-    
-    <summary type="html">
-    
-      스위스 은행 UBS의 2026 억만장자 리포트에서 전 세계 억만장자가 3302명으로 처음 3000명을 넘었고 한국은 31명에서 52명으로 68% 늘었습니다. 한국 억만장자 총자산은 139.2% 급증했습니다. 뉴스1 보도로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
-    
-    
-      <category term="주식" scheme="https://tuhbm.github.io/tags/%EC%A3%BC%EC%8B%9D/"/>
-    
-      <category term="투자" scheme="https://tuhbm.github.io/tags/%ED%88%AC%EC%9E%90/"/>
-    
-      <category term="AI" scheme="https://tuhbm.github.io/tags/AI/"/>
-    
-      <category term="부자" scheme="https://tuhbm.github.io/tags/%EB%B6%80%EC%9E%90/"/>
     
   </entry>
   
