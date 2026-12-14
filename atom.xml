@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-13T23:00:00.000Z</updated>
+  <updated>2026-12-14T23:20:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>고향사랑기부제 10만·20만원 환급 계산</title>
+    <link href="https://tuhbm.github.io/2026/12/15/hometownLoveDonationTaxCredit2026/"/>
+    <id>https://tuhbm.github.io/2026/12/15/hometownLoveDonationTaxCredit2026/</id>
+    <published>2026-12-14T23:20:00.000Z</published>
+    <updated>2026-12-14T23:20:00.000Z</updated>
+    
+    <summary type="html">
+    
+      고향사랑기부금은 10만원까지 세금에서 전액 빠지고, 10만~20만원 구간은 44%를 돌려받습니다. 금액별 혜택과 12월에 확인할 조건을 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
+    
+    
+      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
+    
+      <category term="연말정산" scheme="https://tuhbm.github.io/tags/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0/"/>
+    
+      <category term="세액공제" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C/"/>
+    
+  </entry>
   
   <entry>
     <title>2027 국민연금 보험료 10%, 월급별 인상액</title>
@@ -531,34 +557,6 @@
       <category term="국제" scheme="https://tuhbm.github.io/tags/%EA%B5%AD%EC%A0%9C/"/>
     
       <category term="화폐" scheme="https://tuhbm.github.io/tags/%ED%99%94%ED%8F%90/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>수능 AI 커닝 막는 데 약 20억 원 — 복도감독관 추가·필기구 일괄 지급, 교육부 12개 교육청에 특교금 5억 지원</title>
-    <link href="https://tuhbm.github.io/2026/12/04/csatAiCheatingPrevention2BillionWon/"/>
-    <id>https://tuhbm.github.io/2026/12/04/csatAiCheatingPrevention2BillionWon/</id>
-    <published>2026-12-03T22:59:00.000Z</published>
-    <updated>2026-12-03T22:59:00.000Z</updated>
-    
-    <summary type="html">
-    
-      올해 수능을 앞두고 AI 스마트안경 등 첨단기기를 활용한 부정행위를 막는 데 약 20억 원이 추가로 쓰인 것으로 파악됐습니다. 교육부는 12개 시도교육청에 특별교부금 5억 1777만 원을 지원합니다. 뉴스1 보도로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="사회" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%82%AC%ED%9A%8C/"/>
-    
-    
-      <category term="AI" scheme="https://tuhbm.github.io/tags/AI/"/>
-    
-      <category term="교육" scheme="https://tuhbm.github.io/tags/%EA%B5%90%EC%9C%A1/"/>
-    
-      <category term="수능" scheme="https://tuhbm.github.io/tags/%EC%88%98%EB%8A%A5/"/>
-    
-      <category term="예산" scheme="https://tuhbm.github.io/tags/%EC%98%88%EC%82%B0/"/>
     
   </entry>
   
