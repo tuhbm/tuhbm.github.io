@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    
+<!-- Google tag (gtag.js) - GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K4QDFV5ZBM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K4QDFV5ZBM');
+</script>
+<!-- End Google tag -->
+
+ 
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4940548197015353" crossorigin="anonymous"></script>
+    <title>Hexo 글에서 물결표(~)가 취소선으로 바뀐 날, 89편을 한 번에 고친 기록 | 코드머니 브리핑</title>
+    <meta name="google-site-verification" content="-p8gKAM2rWXrLMIE_2lihVvsLgdqQj4MZ-tBbLssnSg">
+    <meta name="naver-site-verification" content="a1885616f6d673099c6fbf6c59cf4e0084a6d421">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    
+    
+    <link rel="canonical" href="https://tuhbm.github.io/2026/12/15/hexoTildeStrikethroughBoldPitfalls/">
+    
+    
+    <meta name="description" content="숫자 범위 사이에 취소선이 그어져 있었다연말정산·금리·종부세 글에서 이상한 표시를 발견했다. 예를 들어 신청은 1~3일, 처리는 5~7일 같은 문장이 화면에서는 “3일, 처리는 5” 부분에 취소선이 쭉 그어진 채 나왔다. 오타도 아니고 내가 취소선을 쓴 적도 없었다. 원인은 물결표(~)였다. 마크다운 변환기(marked)가 ~를 취소선 기호로 해석한 것이다">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hexo 글에서 물결표(~)가 취소선으로 바뀐 날, 89편을 한 번에 고친 기록">
+<meta property="og:url" content="https://tuhbm.github.io/2026/12/15/hexoTildeStrikethroughBoldPitfalls/index.html">
+<meta property="og:site_name" content="코드머니 브리핑">
+<meta property="og:description" content="숫자 범위 사이에 취소선이 그어져 있었다연말정산·금리·종부세 글에서 이상한 표시를 발견했다. 예를 들어 신청은 1~3일, 처리는 5~7일 같은 문장이 화면에서는 “3일, 처리는 5” 부분에 취소선이 쭉 그어진 채 나왔다. 오타도 아니고 내가 취소선을 쓴 적도 없었다. 원인은 물결표(~)였다. 마크다운 변환기(marked)가 ~를 취소선 기호로 해석한 것이다">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-15T06:10:00.000Z">
+<meta property="article:modified_time" content="2026-12-15T06:10:00.000Z">
+<meta property="article:author" content="Taekyun Kim">
+<meta property="article:tag" content="Hexo">
+<meta property="article:tag" content="블로그운영">
+<meta property="article:tag" content="마크다운">
+<meta property="article:tag" content="빌드오류">
+<meta name="twitter:card" content="summary"> 
+    <link rel="alternate" href="/atom.xml" title="코드머니 브리핑" type="application/atom+xml">
+     
+    <link rel="icon" href="/favicon.png">
+     
+    <link href="//fonts.googleapis.com/css?family=Source+Code+Pro" rel="stylesheet" type="text/css">
+     
+<link rel="stylesheet" href="/css/style.css">
+
+  <meta name="generator" content="Hexo 5.4.0"></head>
+</html>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">코드머니 브리핑</a>
+      </h1>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"></a>
+        
+          <a class="main-nav-link" href="/">Home</a>
+        
+          <a class="main-nav-link" href="/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+          <a id="nav-rss-link" class="nav-icon" href="/atom.xml" title="RSS Feed"></a>
+        
+        <a id="nav-search-btn" class="nav-icon" title="검색"></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://tuhbm.github.io"></form>
+      </div>
+    </div>
+  </div>
+</header>
+      <div class="outer">
+        <section id="main"><article id="post-hexoTildeStrikethroughBoldPitfalls" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2026/12/15/hexoTildeStrikethroughBoldPitfalls/" class="article-date">
+  <time datetime="2026-12-15T06:10:00.000Z" itemprop="datePublished">2026-12-15</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/%EA%B8%B0%ED%83%80/">기타</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="article-title" itemprop="name">
+      Hexo 글에서 물결표(~)가 취소선으로 바뀐 날, 89편을 한 번에 고친 기록
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h2 id="숫자-범위-사이에-취소선이-그어져-있었다"><a href="#숫자-범위-사이에-취소선이-그어져-있었다" class="headerlink" title="숫자 범위 사이에 취소선이 그어져 있었다"></a>숫자 범위 사이에 취소선이 그어져 있었다</h2><p>연말정산·금리·종부세 글에서 이상한 표시를 발견했다. 예를 들어 <code>신청은 1~3일, 처리는 5~7일</code> 같은 문장이 화면에서는 “3일, 처리는 5” 부분에 취소선이 쭉 그어진 채 나왔다. 오타도 아니고 내가 취소선을 쓴 적도 없었다.</p>
+<p>원인은 물결표(<code>~</code>)였다. 마크다운 변환기(marked)가 <code>~</code>를 <strong>취소선 기호</strong>로 해석한 것이다. 같은 문단에 <code>~</code>가 두 번 나오면 그 사이가 통째로 <code>&lt;del&gt;</code>로 바뀐다. 숫자 범위를 자주 쓰는 경제·세금 글에서는 거의 매번 터질 수 있는 문제였고, 확인해 보니 과거 글 89편, 610곳이 같은 상태였다. 이 글은 원인을 재현하고, 전체 글을 안전하게 고친 과정을 정리한 기록이다.</p>
+<span id="more"></span>
+
+<h2 id="직접-재현해-보기"><a href="#직접-재현해-보기" class="headerlink" title="직접 재현해 보기"></a>직접 재현해 보기</h2><p>블로그에 설치된 marked(1.2.9)에 같은 문장을 넣어 봤다. Hexo 렌더러(<code>hexo-renderer-marked</code> 3.3.0)가 쓰는 계열이다.</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> marked = <span class="built_in">require</span>(<span class="string">&#x27;marked&#x27;</span>);</span><br><span class="line">marked(<span class="string">&#x27;신청은 1~3일, 처리는 5~7일 걸립니다.&#x27;</span>);</span><br><span class="line"><span class="comment">// &lt;p&gt;신청은 1&lt;del&gt;3일, 처리는 5&lt;/del&gt;7일 걸립니다.&lt;/p&gt;</span></span><br></pre></td></tr></table></figure>
+
+<p>첫 번째 범위의 <code>~</code>부터 두 번째 범위의 <code>~</code>까지가 하나의 취소선으로 묶였다. 숫자 범위가 한 문장에 둘 있으면 그 사이 전체가 지워진 것처럼 보인다.</p>
+<h2 id="해결책-세-가지와-내가-고른-것"><a href="#해결책-세-가지와-내가-고른-것" class="headerlink" title="해결책 세 가지와 내가 고른 것"></a>해결책 세 가지와 내가 고른 것</h2><table>
+<thead>
+<tr>
+<th>방법</th>
+<th>결과</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>전각 물결표 <code>∼</code>(U+223C)로 교체</td>
+<td>정상 표시</td>
+<td>글자 모양이 거의 같다. 채택</td>
+</tr>
+<tr>
+<td>백슬래시 이스케이프 <code>\~</code></td>
+<td>정상 표시</td>
+<td>매번 붙여야 하고 빠뜨리기 쉽다</td>
+</tr>
+<tr>
+<td><code>~</code> 대신 “에서”, “부터” 같은 표현</td>
+<td>정상 표시</td>
+<td>문장을 일일이 고쳐야 한다</td>
+</tr>
+</tbody></table>
+<p>앞의 두 방법은 렌더링 결과를 직접 확인했다.</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">marked(<span class="string">&#x27;신청은 1∼3일, 처리는 5∼7일 걸립니다.&#x27;</span>);</span><br><span class="line"><span class="comment">// &lt;p&gt;신청은 1∼3일, 처리는 5∼7일 걸립니다.&lt;/p&gt;</span></span><br><span class="line">marked(<span class="string">&#x27;신청은 1\\~3일, 처리는 5\\~7일 걸립니다.&#x27;</span>);</span><br><span class="line"><span class="comment">// &lt;p&gt;신청은 1~3일, 처리는 5~7일 걸립니다.&lt;/p&gt;</span></span><br></pre></td></tr></table></figure>
+
+<p><code>∼</code>는 눈으로 보면 <code>~</code>와 거의 구분되지 않으면서 마크다운 기호가 아니다. 글을 쓸 때 습관적으로 입력하는 것만 바꾸면 되기 때문에 이 방법을 골랐다. 다만 검색할 때는 <code>~</code>와 다른 글자로 취급될 수 있다는 점은 감수했다.</p>
+<h2 id="개수만-세면-오탐이-난다"><a href="#개수만-세면-오탐이-난다" class="headerlink" title="개수만 세면 오탐이 난다"></a>개수만 세면 오탐이 난다</h2><p>처음에는 “한 줄에 <code>~</code>가 두 개 이상이면 고친다”고 단순하게 접근했다. 그런데 이 규칙으로 점검 스크립트를 돌렸더니 이미 고친 뒤인데도 3편, 10곳이 걸렸다. 걸린 줄을 직접 렌더링해 보니 취소선이 생기지 않는 줄이 있었다. 아래 방식으로 다시 돌렸을 때는 3편 모두 문제가 아니었다.</p>
+<figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="strong">**30~50대 직장인**</span>: 지금의 30~50대가 노년기에 접어드는 시점입니다.</span><br></pre></td></tr></table></figure>
+
+<p>첫 <code>~</code>는 볼드(<code>**</code>) 안에, 둘째 <code>~</code>는 볼드 밖에 있다. marked는 볼드를 먼저 묶기 때문에 두 <code>~</code>가 <strong>같은 범위에 있지 않아</strong> 취소선으로 짝지어지지 않는다. 또 머리말(front matter)의 <code>description</code>에 있는 <code>~</code>는 마크다운으로 렌더링되지 않으니 건드릴 필요가 없다.</p>
+<p>그래서 개수를 세는 대신 <strong>marked로 직접 렌더링해서 <code>&lt;del&gt;</code>이 생기는 줄만</strong> 고치는 방식으로 바꿨다. 코드 블록, 머리말, 링크 주소 안의 <code>~</code>(예: <code>https://example.com/~user</code>)도 그대로 둬야 하기 때문이다.</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 사용: node fixtilde.js          → 점검만(파일 수정 없음)</span></span><br><span class="line"><span class="comment">//       node fixtilde.js --write  → 실제 치환</span></span><br><span class="line"><span class="keyword">const</span> fs = <span class="built_in">require</span>(<span class="string">&#x27;fs&#x27;</span>), path = <span class="built_in">require</span>(<span class="string">&#x27;path&#x27;</span>);</span><br><span class="line"><span class="keyword">const</span> marked = <span class="built_in">require</span>(<span class="string">&#x27;marked&#x27;</span>);</span><br><span class="line"><span class="keyword">const</span> dir = <span class="string">&#x27;source/_posts&#x27;</span>, write = process.argv.includes(<span class="string">&#x27;--write&#x27;</span>);</span><br><span class="line"><span class="keyword">const</span> hasDel = <span class="function"><span class="params">s</span> =&gt;</span> <span class="regexp">/&lt;del&gt;/</span>.test(marked(s));</span><br><span class="line"><span class="keyword">let</span> files = <span class="number">0</span>, spots = <span class="number">0</span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">function</span> <span class="title">fixLine</span>(<span class="params">line</span>) </span>&#123;</span><br><span class="line">  <span class="keyword">if</span> ((line.match(<span class="regexp">/~/g</span>) || []).length &lt; <span class="number">2</span>) <span class="keyword">return</span> line;</span><br><span class="line">  <span class="comment">// 표 행은 칸(|)마다 따로 렌더링되므로 칸 단위로 판정한다</span></span><br><span class="line">  <span class="keyword">const</span> cells = line.startsWith(<span class="string">&#x27;|&#x27;</span>) ? line.split(<span class="string">&#x27;|&#x27;</span>) : [line];</span><br><span class="line">  <span class="keyword">return</span> cells.map(<span class="function"><span class="params">c</span> =&gt;</span> hasDel(c)</span><br><span class="line">    ? (spots += (c.match(<span class="regexp">/~/g</span>) || []).length, c.replace(<span class="regexp">/~/g</span>, <span class="string">&#x27;∼&#x27;</span>))</span><br><span class="line">    : c).join(<span class="string">&#x27;|&#x27;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">for</span> (<span class="keyword">const</span> f <span class="keyword">of</span> fs.readdirSync(dir).filter(<span class="function"><span class="params">n</span> =&gt;</span> n.endsWith(<span class="string">&#x27;.md&#x27;</span>))) &#123;</span><br><span class="line">  <span class="keyword">const</span> before = spots;</span><br><span class="line">  <span class="keyword">let</span> inCode = <span class="literal">false</span>, dashes = <span class="number">0</span>;</span><br><span class="line">  <span class="keyword">const</span> out = fs.readFileSync(path.join(dir, f), <span class="string">&#x27;utf8&#x27;</span>).split(<span class="string">&#x27;\n&#x27;</span>).map(<span class="function"><span class="params">line</span> =&gt;</span> &#123;</span><br><span class="line">    <span class="keyword">if</span> (dashes &lt; <span class="number">2</span>) &#123; <span class="keyword">if</span> (<span class="regexp">/^---\s*$/</span>.test(line)) dashes++; <span class="keyword">return</span> line; &#125; <span class="comment">// 머리말 제외</span></span><br><span class="line">    <span class="keyword">if</span> (<span class="regexp">/^\s*(```|~~~)/</span>.test(line)) &#123; inCode = !inCode; <span class="keyword">return</span> line; &#125;</span><br><span class="line">    <span class="keyword">return</span> inCode ? line : fixLine(line);</span><br><span class="line">  &#125;).join(<span class="string">&#x27;\n&#x27;</span>);</span><br><span class="line">  <span class="keyword">if</span> (spots &gt; before) &#123;</span><br><span class="line">    files++; <span class="built_in">console</span>.log(f, (spots - before) + <span class="string">&#x27;곳&#x27;</span>);</span><br><span class="line">    <span class="keyword">if</span> (write) fs.writeFileSync(path.join(dir, f), out);</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="built_in">console</span>.log(<span class="string">`대상 <span class="subst">$&#123;files&#125;</span>편, <span class="subst">$&#123;spots&#125;</span>곳`</span> + (write ? <span class="string">&#x27; (수정 완료)&#x27;</span> : <span class="string">&#x27; (점검만)&#x27;</span>));</span><br></pre></td></tr></table></figure>
+
+<p>먼저 <code>--write</code> 없이 돌려서 대상 목록을 보고, 괜찮으면 <code>--write</code>로 실제 수정한다. 한 번에 89편을 고치는 작업이라 점검 모드를 따로 둔 게 마음이 편했다. 작은 샘플 글로 머리말·표·링크·코드 블록이 그대로 남는지도 확인했고, 지금 저장소에서는 대상이 0편으로 나온다.</p>
+<h2 id="같은-계열의-함정-볼드가-깨지는-경우"><a href="#같은-계열의-함정-볼드가-깨지는-경우" class="headerlink" title="같은 계열의 함정, 볼드가 깨지는 경우"></a>같은 계열의 함정, 볼드가 깨지는 경우</h2><p>물결표를 잡으면서 알게 된 또 하나의 문제가 볼드다. 다음 두 문장은 의미가 같은데 결과가 다르다.</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">marked(<span class="string">&#x27;금리가 **연 3.5%**로 확정됐습니다.&#x27;</span>);</span><br><span class="line"><span class="comment">// &lt;p&gt;금리가 **연 3.5%**로 확정됐습니다.&lt;/p&gt;          ← ** 가 그대로 노출</span></span><br><span class="line"></span><br><span class="line">marked(<span class="string">&#x27;금리가 **연 3.5% 확정**했습니다.&#x27;</span>);</span><br><span class="line"><span class="comment">// &lt;p&gt;금리가 &lt;strong&gt;연 3.5% 확정&lt;/strong&gt;했습니다.&lt;/p&gt;</span></span><br></pre></td></tr></table></figure>
+
+<p>닫는 <code>**</code> 바로 앞이 <code>%</code>·따옴표·괄호 같은 문장부호이고, 바로 뒤에 한글이 붙으면 볼드가 닫히지 않는다. CommonMark의 “닫는 기호는 직전 글자가 문장부호일 때 뒤에 공백이나 문장부호가 와야 한다”는 규칙 때문이다. 한글은 글자로 취급되므로 걸린다. 고치는 방법은 단순하다. <strong>볼드 경계가 항상 글자나 숫자로 끝나게</strong> 문장을 바꾸면 된다.</p>
+<h2 id="재발-방지"><a href="#재발-방지" class="headerlink" title="재발 방지"></a>재발 방지</h2><p>이 블로그는 글을 매일 쓰기 때문에 사람이 기억하는 방식으로는 막을 수 없었다. 그래서 발행 전에 돌리는 검증 스크립트에 두 가지를 넣었다.</p>
+<table>
+<thead>
+<tr>
+<th>검사</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>물결표 취소선 위험</td>
+<td>한 줄(표는 한 칸)에 <code>~</code>가 두 번 이상이면 경고</td>
+</tr>
+<tr>
+<td>볼드 경계 위험</td>
+<td>닫는 <code>**</code> 앞이 문장부호이고 뒤에 한글이 붙으면 경고</td>
+</tr>
+</tbody></table>
+<p>검증 스크립트의 물결표 검사는 위에서 말한 대로 개수만 세기 때문에 보수적이다. 경고가 뜨면 그 줄을 렌더링해서 정말 <code>&lt;del&gt;</code>이 생기는지 확인하고, 숫자 범위라면 <code>∼</code>로 바꾼다.</p>
+<p>마지막 확인은 빌드 결과물이다. 글을 고친 뒤에는 이렇게 센다.</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">npx hexo clean &amp;&amp; npx hexo generate</span><br><span class="line">grep -l <span class="string">&quot;&lt;del&gt;&quot;</span> public/2026/*/*/*/index.html   <span class="comment"># 0건이어야 한다</span></span><br><span class="line">grep -l <span class="string">&#x27;\*\*&#x27;</span> public/2026/*/*/*/index.html    <span class="comment"># ** 가 노출된 글도 0건이어야 한다</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="정리"><a href="#정리" class="headerlink" title="정리"></a>정리</h2><ul>
+<li>마크다운에서 <code>~</code>는 같은 범위에 두 번 나오면 취소선이 된다. 숫자 범위를 쓰는 글에서 특히 잘 터진다.</li>
+<li>고치는 가장 간편한 방법은 전각 <code>∼</code>로 바꾸는 것이다. 이스케이프(<code>\~</code>)도 되지만 빠뜨리기 쉽다.</li>
+<li>일괄 수정할 때는 개수를 세지 말고 변환기를 직접 돌려 <code>&lt;del&gt;</code>이 생기는 줄만 고친다. 머리말·코드 블록·링크 주소는 건드리지 않는다.</li>
+<li>볼드는 닫는 <code>**</code> 앞이 문장부호이고 뒤가 한글이면 깨진다. 경계를 글자로 끝내면 된다.</li>
+<li>고친 뒤에는 빌드 결과물에서 <code>&lt;del&gt;</code>과 <code>**</code>가 0건인지 확인한다.</li>
+</ul>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2026/12/15/hexoTildeStrikethroughBoldPitfalls/" data-id="cmxobj4ve00n6xnniby67ffox" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2026/12/15/hexoTildeStrikethroughBoldPitfalls/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Hexo/" rel="tag">Hexo</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4/" rel="tag">마크다운</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B8%94%EB%A1%9C%EA%B7%B8%EC%9A%B4%EC%98%81/" rel="tag">블로그운영</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B9%8C%EB%93%9C%EC%98%A4%EB%A5%98/" rel="tag">빌드오류</a></li></ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+  
+    <a href="/2026/12/15/hometownLoveDonationTaxCredit2026/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">이전</strong>
+      <div class="article-nav-title">고향사랑기부제 10만·20만원 환급 계산</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+<section id="comments">
+  <div id="disqus_thread">
+    <noscript>Please enable JavaScript to view the <a target="_blank" rel="noopener" href="//disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+  </div>
+</section>
+</section>
+        
+          <aside id="sidebar">
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">카테고리</h3>
+    <div class="widget">
+      
+      <ul class="category-list">
+      
+        <li class="category-list-item">
+          <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>
+          
+          
+          <ul class="category-list-child">
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/HTML%C2%B7CSS/">HTML·CSS</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/Java/">Java</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/Python/">Python</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/SEO/">SEO</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/%EA%B8%B0%ED%83%80/">기타</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/%EB%8F%85%EC%84%9C/">독서</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC/">용어정리</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EC%BD%94%EB%93%9C/%ED%9A%8C%EA%B3%A0%C2%B7%EC%97%90%EC%84%B8%EC%9D%B4/">회고·에세이</a>
+            </li>
+            
+          </ul>
+          
+        </li>
+      
+        <li class="category-list-item">
+          <a class="category-list-link" href="/categories/%EB%A8%B8%EB%8B%88/">머니</a>
+          
+          
+          <ul class="category-list-child">
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%A8%B8%EB%8B%88/%EB%B6%80%EB%8F%99%EC%82%B0/">부동산</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%A8%B8%EB%8B%88/%EC%8B%9C%EC%9E%A5%EB%B6%84%EC%84%9D/">시장분석</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%A8%B8%EB%8B%88/%ED%88%AC%EC%9E%90/">투자</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%A8%B8%EB%8B%88/%ED%88%AC%EC%9E%90%EC%9D%BC%EC%A7%80/">투자일지</a>
+            </li>
+            
+          </ul>
+          
+        </li>
+      
+        <li class="category-list-item">
+          <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/">브리핑</a>
+          
+          
+          <ul class="category-list-child">
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/IT%EA%B3%BC%ED%95%99/">IT과학</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/">경제</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B3%BC%ED%95%99/">과학</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B5%AD%EC%A0%9C/">국제</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%82%AC%ED%9A%8C/">사회</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%83%9D%ED%99%9C%EB%AC%B8%ED%99%94/">생활문화</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%8A%A4%ED%8F%AC%EC%B8%A0/">스포츠</a>
+            </li>
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%97%B0%EC%98%88/">연예</a>
+            </li>
+            
+          </ul>
+          
+        </li>
+      
+        <li class="category-list-item">
+          <a class="category-list-link" href="/categories/%EA%B8%B0%ED%83%80/">기타</a>
+          
+          
+          <ul class="category-list-child">
+            
+            <li class="category-list-item">
+              <a class="category-list-link" href="/categories/%EA%B8%B0%ED%83%80/%EB%B8%94%EB%A1%9C%EA%B7%B8%EC%9A%B4%EC%98%81/">블로그운영</a>
+            </li>
+            
+          </ul>
+          
+        </li>
+      
+      </ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">최근 포스트</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/2026/12/15/hexoTildeStrikethroughBoldPitfalls/">Hexo 글에서 물결표(~)가 취소선으로 바뀐 날, 89편을 한 번에 고친 기록</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/15/hometownLoveDonationTaxCredit2026/">고향사랑기부제 10만·20만원 환급 계산</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/14/nationalPensionRate10Percent2027Salary/">2027 국민연금 보험료 10%, 월급별 인상액</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/11/yearEndTaxRefundAdditionalPaymentGuide2027/">연말정산 환급일과 추가납부 분납, 정산 후 할 일</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/11/shortParentalLeaveWinterVacationPay2026/">단기 육아휴직, 겨울방학 신청 조건과 급여</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap" style="display: none;">
+    <h3 class="widget-title">아카이브</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/12/">12월 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/11/">11월 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/10/">10월 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/09/">9월 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/08/">8월 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/02/">2월 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/01/">1월 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/11/">11월 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/10/">10월 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2021/10/">10월 2021</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2021/09/">9월 2021</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2021/08/">8월 2021</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2021/03/">3월 2021</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/11/">11월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/09/">9월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/08/">8월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/07/">7월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/06/">6월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/04/">4월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/03/">3월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/02/">2월 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/12/">12월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/11/">11월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/10/">10월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/09/">9월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/08/">8월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/06/">6월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/04/">4월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/03/">3월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/02/">2월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2018/01/">1월 2018</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2017/09/">9월 2017</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2017/08/">8월 2017</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2017/07/">7월 2017</a></li></ul>
+    </div>
+  </div>
+
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      &copy; 2026 Taekyun Kim<br>
+      Powered by <a href="http://hexo.io/" target="_blank" rel="external nofollow noopener noreferrer">Hexo</a>
+    </div>
+  </div>
+</footer>
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+<script>
+  var disqus_shortname = 'bogo-baeuneun-gaebal-6734';
+  
+  var disqus_url = 'https://tuhbm.github.io/2026/12/15/hexoTildeStrikethroughBoldPitfalls/';
+  
+  (function(){
+    var dsq = document.createElement('script');
+    dsq.type = 'text/javascript';
+    dsq.async = true;
+    dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+  })();
+</script>
+
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
+
+
+  
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.css">
+
+  
+<script src="/fancybox/jquery.fancybox.pack.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+  </div>
+</body>
