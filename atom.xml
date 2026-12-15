@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-15T06:10:00.000Z</updated>
+  <updated>2026-12-15T06:30:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>임신 초기부터 출산까지 주수별 검사·주의사항 정리</title>
+    <link href="https://tuhbm.github.io/2026/12/15/pregnancyEarlyToBirthGuide2026/"/>
+    <id>https://tuhbm.github.io/2026/12/15/pregnancyEarlyToBirthGuide2026/</id>
+    <published>2026-12-15T06:30:00.000Z</published>
+    <updated>2026-12-15T06:30:00.000Z</updated>
+    
+    <summary type="html">
+    
+      임신 초기 입덧·약물·출혈 주의부터 중기 검사 일정, 후기 접종과 임신중독증, 진통과 양막파수 신호까지 주수별로 정리했습니다. 질병관리청·식약처·병원 자료와 지원제도를 함께 담았습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="생활문화" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%83%9D%ED%99%9C%EB%AC%B8%ED%99%94/"/>
+    
+    
+      <category term="안전" scheme="https://tuhbm.github.io/tags/%EC%95%88%EC%A0%84/"/>
+    
+      <category term="건강" scheme="https://tuhbm.github.io/tags/%EA%B1%B4%EA%B0%95/"/>
+    
+      <category term="육아" scheme="https://tuhbm.github.io/tags/%EC%9C%A1%EC%95%84/"/>
+    
+  </entry>
   
   <entry>
     <title>Hexo 글에서 물결표(~)가 취소선으로 바뀐 날, 89편을 한 번에 고친 기록</title>
@@ -40,9 +66,9 @@
     
       <category term="블로그운영" scheme="https://tuhbm.github.io/tags/%EB%B8%94%EB%A1%9C%EA%B7%B8%EC%9A%B4%EC%98%81/"/>
     
-      <category term="빌드오류" scheme="https://tuhbm.github.io/tags/%EB%B9%8C%EB%93%9C%EC%98%A4%EB%A5%98/"/>
-    
       <category term="마크다운" scheme="https://tuhbm.github.io/tags/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4/"/>
+    
+      <category term="빌드오류" scheme="https://tuhbm.github.io/tags/%EB%B9%8C%EB%93%9C%EC%98%A4%EB%A5%98/"/>
     
   </entry>
   
@@ -531,34 +557,6 @@
       <category term="문화" scheme="https://tuhbm.github.io/tags/%EB%AC%B8%ED%99%94/"/>
     
       <category term="웹툰" scheme="https://tuhbm.github.io/tags/%EC%9B%B9%ED%88%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>열을 가하면 16초간만 나타나는 &#39;열 지문&#39; — KAIST, AI 복제까지 막는 위조 방지 보안소재 개발</title>
-    <link href="https://tuhbm.github.io/2026/12/04/kaistThermalFingerprintAntiCounterfeit/"/>
-    <id>https://tuhbm.github.io/2026/12/04/kaistThermalFingerprintAntiCounterfeit/</id>
-    <published>2026-12-03T23:05:00.000Z</published>
-    <updated>2026-12-03T23:05:00.000Z</updated>
-    
-    <summary type="html">
-    
-      KAIST 연구팀이 액체금속을 활용해 물리적 위조와 AI 기반 디지털 복제를 동시에 억제하는 보안소재를 개발했습니다. 열을 가하면 제품마다 다른 열 지문이 약 16초간만 나타납니다. 헤럴드경제 보도로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="IT과학" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/IT%EA%B3%BC%ED%95%99/"/>
-    
-    
-      <category term="AI" scheme="https://tuhbm.github.io/tags/AI/"/>
-    
-      <category term="연구개발" scheme="https://tuhbm.github.io/tags/%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C/"/>
-    
-      <category term="과학" scheme="https://tuhbm.github.io/tags/%EA%B3%BC%ED%95%99/"/>
-    
-      <category term="보안" scheme="https://tuhbm.github.io/tags/%EB%B3%B4%EC%95%88/"/>
     
   </entry>
   
