@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-16T04:30:00.000Z</updated>
+  <updated>2026-12-16T23:20:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,58 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>자동차세 12월 31일 마감, 내 세금 계산법</title>
+    <link href="https://tuhbm.github.io/2026/12/17/carTaxSecondHalfDueDec31Calculation2026/"/>
+    <id>https://tuhbm.github.io/2026/12/17/carTaxSecondHalfDueDec31Calculation2026/</id>
+    <published>2026-12-16T23:20:00.000Z</published>
+    <updated>2026-12-16T23:20:00.000Z</updated>
+    
+    <summary type="html">
+    
+      2026년 2기분 자동차세 납부기간은 12월 16일부터 31일까지입니다. 배기량·차령별 계산 예시와 납부 방법, 가산세, 2027년 1월 연납 공제를 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
+    
+    
+      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
+    
+      <category term="재테크" scheme="https://tuhbm.github.io/tags/%EC%9E%AC%ED%85%8C%ED%81%AC/"/>
+    
+      <category term="세금" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EA%B8%88/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>근로장려금 상반기분 12월 17일 지급, 확인법</title>
+    <link href="https://tuhbm.github.io/2026/12/17/earnedIncomeTaxCreditFirstHalf2026Dec17/"/>
+    <id>https://tuhbm.github.io/2026/12/17/earnedIncomeTaxCreditFirstHalf2026Dec17/</id>
+    <published>2026-12-16T23:10:00.000Z</published>
+    <updated>2026-12-16T23:10:00.000Z</updated>
+    
+    <summary type="html">
+    
+      2026년 상반기분 근로장려금은 12월 17일 지급 예정이며 법정 기한은 12월 30일입니다. 지급액 35% 계산법, 입금이 없을 때 확인할 이유, 조회 방법을 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
+    
+    
+      <category term="직장인" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%9E%A5%EC%9D%B8/"/>
+    
+      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
+    
+      <category term="세금" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EA%B8%88/"/>
+    
+  </entry>
   
   <entry>
     <title>0세부터 20세까지 자녀 경제교육·종잣돈 3단계 로드맵</title>
@@ -144,9 +196,9 @@
     
       <category term="블로그운영" scheme="https://tuhbm.github.io/tags/%EB%B8%94%EB%A1%9C%EA%B7%B8%EC%9A%B4%EC%98%81/"/>
     
-      <category term="마크다운" scheme="https://tuhbm.github.io/tags/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4/"/>
-    
       <category term="빌드오류" scheme="https://tuhbm.github.io/tags/%EB%B9%8C%EB%93%9C%EC%98%A4%EB%A5%98/"/>
+    
+      <category term="마크다운" scheme="https://tuhbm.github.io/tags/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4/"/>
     
   </entry>
   
@@ -499,60 +551,6 @@
       <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
     
       <category term="노동" scheme="https://tuhbm.github.io/tags/%EB%85%B8%EB%8F%99/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>연말정산 막판 절세, 12월 31일까지 할 일 3가지</title>
-    <link href="https://tuhbm.github.io/2026/12/07/yearEndTaxSettlementLastMinute2026/"/>
-    <id>https://tuhbm.github.io/2026/12/07/yearEndTaxSettlementLastMinute2026/</id>
-    <published>2026-12-07T00:10:00.000Z</published>
-    <updated>2026-12-07T00:10:00.000Z</updated>
-    
-    <summary type="html">
-    
-      연금저축·IRP 900만 원 세액공제 계산, 고향사랑기부 50만 원 기부 시 돌려받는 금액, 2027년 1월 일괄제공 동의 일정까지 12월 31일 전에 챙길 것을 공식 자료로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
-    
-    
-      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
-    
-      <category term="재테크" scheme="https://tuhbm.github.io/tags/%EC%9E%AC%ED%85%8C%ED%81%AC/"/>
-    
-      <category term="세금" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EA%B8%88/"/>
-    
-      <category term="연금" scheme="https://tuhbm.github.io/tags/%EC%97%B0%EA%B8%88/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>OTT 이용률 91.4%, 숏폼은 거의 매일 본다 — 2026 콘텐츠 이용행태 조사, AI 제작 숏폼 시청 경험 74.5%</title>
-    <link href="https://tuhbm.github.io/2026/12/04/ott914PercentShortFormDailyContentSurvey/"/>
-    <id>https://tuhbm.github.io/2026/12/04/ott914PercentShortFormDailyContentSurvey/</id>
-    <published>2026-12-03T23:17:00.000Z</published>
-    <updated>2026-12-03T23:17:00.000Z</updated>
-    
-    <summary type="html">
-    
-      문체부와 한국콘텐츠진흥원의 2026 콘텐츠 이용행태 조사에서 OTT 이용률이 91.4%로 오르고 숏폼 이용자 71.9%가 거의 매일 영상을 보는 것으로 나타났습니다. 유료 구독 지출과 AI 콘텐츠 경험을 서울경제 보도로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="IT과학" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/IT%EA%B3%BC%ED%95%99/"/>
-    
-    
-      <category term="소비트렌드" scheme="https://tuhbm.github.io/tags/%EC%86%8C%EB%B9%84%ED%8A%B8%EB%A0%8C%EB%93%9C/"/>
-    
-      <category term="AI" scheme="https://tuhbm.github.io/tags/AI/"/>
-    
-      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
     
   </entry>
   
