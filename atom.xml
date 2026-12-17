@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-17T00:00:00.000Z</updated>
+  <updated>2026-12-17T23:40:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,58 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>문화누리카드 12월 31일 소멸, 잔액 쓰는 법</title>
+    <link href="https://tuhbm.github.io/2026/12/18/cultureNuriCardDec31Expiry2026/"/>
+    <id>https://tuhbm.github.io/2026/12/18/cultureNuriCardDec31Expiry2026/</id>
+    <published>2026-12-17T23:40:00.000Z</published>
+    <updated>2026-12-17T23:40:00.000Z</updated>
+    
+    <summary type="html">
+    
+      2026년 문화누리카드 지원금은 12월 31일 23시 59분까지 결제해야 하며 남으면 소멸합니다. 취소 함정, 사용처, 카드 합산, 내년 자동재충전 기준을 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="생활문화" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%83%9D%ED%99%9C%EB%AC%B8%ED%99%94/"/>
+    
+    
+      <category term="문화" scheme="https://tuhbm.github.io/tags/%EB%AC%B8%ED%99%94/"/>
+    
+      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
+    
+      <category term="복지" scheme="https://tuhbm.github.io/tags/%EB%B3%B5%EC%A7%80/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>국가건강검진 12월 31일 마감, 대상 확인법</title>
+    <link href="https://tuhbm.github.io/2026/12/18/nationalHealthCheckupDec31Deadline2026/"/>
+    <id>https://tuhbm.github.io/2026/12/18/nationalHealthCheckupDec31Deadline2026/</id>
+    <published>2026-12-17T23:30:00.000Z</published>
+    <updated>2026-12-17T23:30:00.000Z</updated>
+    
+    <summary type="html">
+    
+      2026년 국가건강검진은 12월 31일 끝나며 암검진은 연장이 없습니다. 짝수년생 대상 확인, 암검진 나이, 직장인 과태료와 검진 전 금식 기준을 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="생활문화" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%83%9D%ED%99%9C%EB%AC%B8%ED%99%94/"/>
+    
+    
+      <category term="직장인" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%9E%A5%EC%9D%B8/"/>
+    
+      <category term="건강" scheme="https://tuhbm.github.io/tags/%EA%B1%B4%EA%B0%95/"/>
+    
+      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
+    
+  </entry>
   
   <entry>
     <title>아이 열날 때 대처법, 해열제 용량과 응급실</title>
@@ -220,9 +272,9 @@
     
       <category term="Hexo" scheme="https://tuhbm.github.io/tags/Hexo/"/>
     
-      <category term="블로그운영" scheme="https://tuhbm.github.io/tags/%EB%B8%94%EB%A1%9C%EA%B7%B8%EC%9A%B4%EC%98%81/"/>
-    
       <category term="마크다운" scheme="https://tuhbm.github.io/tags/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4/"/>
+    
+      <category term="블로그운영" scheme="https://tuhbm.github.io/tags/%EB%B8%94%EB%A1%9C%EA%B7%B8%EC%9A%B4%EC%98%81/"/>
     
       <category term="빌드오류" scheme="https://tuhbm.github.io/tags/%EB%B9%8C%EB%93%9C%EC%98%A4%EB%A5%98/"/>
     
@@ -493,62 +545,6 @@
       <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
     
       <category term="물가" scheme="https://tuhbm.github.io/tags/%EB%AC%BC%EA%B0%80/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>해외주식 양도세 250만 원 공제, 12월 안에 점검할 것</title>
-    <link href="https://tuhbm.github.io/2026/12/09/overseasStockCapitalGainsTaxYearEnd2026/"/>
-    <id>https://tuhbm.github.io/2026/12/09/overseasStockCapitalGainsTaxYearEnd2026/</id>
-    <published>2026-12-08T23:20:00.000Z</published>
-    <updated>2026-12-08T23:20:00.000Z</updated>
-    
-    <summary type="html">
-    
-      해외주식 양도세는 연 250만 원을 공제한 뒤 과세하고 이월되지 않습니다. 국세청 안내와 연말 손익 점검법, 계산 예시, 내년 5월 신고 방법과 가산세를 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
-    
-    
-      <category term="주식" scheme="https://tuhbm.github.io/tags/%EC%A3%BC%EC%8B%9D/"/>
-    
-      <category term="투자" scheme="https://tuhbm.github.io/tags/%ED%88%AC%EC%9E%90/"/>
-    
-      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
-    
-      <category term="재테크" scheme="https://tuhbm.github.io/tags/%EC%9E%AC%ED%85%8C%ED%81%AC/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>농어촌 기본소득 36개 군 확대, 월 15만 원 받는 조건</title>
-    <link href="https://tuhbm.github.io/2026/12/08/ruralBasicIncome36CountiesMonthly150kEligibility/"/>
-    <id>https://tuhbm.github.io/2026/12/08/ruralBasicIncome36CountiesMonthly150kEligibility/</id>
-    <published>2026-12-07T23:50:00.000Z</published>
-    <updated>2026-12-07T23:50:00.000Z</updated>
-    
-    <summary type="html">
-    
-      내년 농어촌 기본소득 시범사업이 17개 군에서 36개 군으로 늘었습니다. 대상 군 전체 명단, 받는 조건과 신청 방법, 군별 추가 지급액, 신규 19개 군 접수 일정을 정부 자료로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="사회" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%82%AC%ED%9A%8C/"/>
-    
-    
-      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
-    
-      <category term="복지" scheme="https://tuhbm.github.io/tags/%EB%B3%B5%EC%A7%80/"/>
-    
-      <category term="인구" scheme="https://tuhbm.github.io/tags/%EC%9D%B8%EA%B5%AC/"/>
-    
-      <category term="지방" scheme="https://tuhbm.github.io/tags/%EC%A7%80%EB%B0%A9/"/>
     
   </entry>
   
