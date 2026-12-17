@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-16T23:20:00.000Z</updated>
+  <updated>2026-12-17T00:00:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>아이 열날 때 대처법, 해열제 용량과 응급실</title>
+    <link href="https://tuhbm.github.io/2026/12/17/childFeverHomeCareEmergencyGuide/"/>
+    <id>https://tuhbm.github.io/2026/12/17/childFeverHomeCareEmergencyGuide/</id>
+    <published>2026-12-17T00:00:00.000Z</published>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    
+    <summary type="html">
+    
+      아이가 열이 날 때 바로 119·응급실로 가야 하는 신호, 체중별 해열제 용량과 복용 간격, 열성경련 대처와 하지 말아야 할 행동을 공공기관 안내로 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="생활문화" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%83%9D%ED%99%9C%EB%AC%B8%ED%99%94/"/>
+    
+    
+      <category term="안전" scheme="https://tuhbm.github.io/tags/%EC%95%88%EC%A0%84/"/>
+    
+      <category term="건강" scheme="https://tuhbm.github.io/tags/%EA%B1%B4%EA%B0%95/"/>
+    
+      <category term="육아" scheme="https://tuhbm.github.io/tags/%EC%9C%A1%EC%95%84/"/>
+    
+  </entry>
   
   <entry>
     <title>자동차세 12월 31일 마감, 내 세금 계산법</title>
@@ -523,34 +549,6 @@
       <category term="인구" scheme="https://tuhbm.github.io/tags/%EC%9D%B8%EA%B5%AC/"/>
     
       <category term="지방" scheme="https://tuhbm.github.io/tags/%EC%A7%80%EB%B0%A9/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>반차 4시간 근무, 12월 10일부터 휴게 없이 퇴근</title>
-    <link href="https://tuhbm.github.io/2026/12/07/halfDayFourHourWorkNoBreakFromDec10/"/>
-    <id>https://tuhbm.github.io/2026/12/07/halfDayFourHourWorkNoBreakFromDec10/</id>
-    <published>2026-12-07T00:20:00.000Z</published>
-    <updated>2026-12-07T00:20:00.000Z</updated>
-    
-    <summary type="html">
-    
-      12월 10일 근로기준법 개정으로 정확히 4시간 일하는 날 근로자가 요청하면 30분 휴게 없이 퇴근할 수 있습니다. 적용 조건, 회사가 정할 신청 절차, 시간 단위 연차 시행일을 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="사회" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%82%AC%ED%9A%8C/"/>
-    
-    
-      <category term="직장인" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%9E%A5%EC%9D%B8/"/>
-    
-      <category term="육아" scheme="https://tuhbm.github.io/tags/%EC%9C%A1%EC%95%84/"/>
-    
-      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
-    
-      <category term="노동" scheme="https://tuhbm.github.io/tags/%EB%85%B8%EB%8F%99/"/>
     
   </entry>
   
