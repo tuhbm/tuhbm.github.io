@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-20T23:30:00.000Z</updated>
+  <updated>2026-12-20T23:45:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>아동기본수당 7월 개편, 13세까지 총 얼마 받나</title>
+    <link href="https://tuhbm.github.io/2026/12/21/childBasicAllowanceJuly2027Reform13YearTotal/"/>
+    <id>https://tuhbm.github.io/2026/12/21/childBasicAllowanceJuly2027Reform13YearTotal/</id>
+    <published>2026-12-20T23:45:00.000Z</published>
+    <updated>2026-12-20T23:45:00.000Z</updated>
+    
+    <summary type="html">
+    
+      2027년 7월 개편되는 아동기본수당은 13세 미만까지 월 20만원, 우대지역 30만원입니다. 0∼12세 총수령액, 현행 대비 증가액, 출생 시기별 적용 방법을 계산했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="생활문화" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%83%9D%ED%99%9C%EB%AC%B8%ED%99%94/"/>
+    
+    
+      <category term="복지" scheme="https://tuhbm.github.io/tags/%EB%B3%B5%EC%A7%80/"/>
+    
+      <category term="육아" scheme="https://tuhbm.github.io/tags/%EC%9C%A1%EC%95%84/"/>
+    
+      <category term="출산" scheme="https://tuhbm.github.io/tags/%EC%B6%9C%EC%82%B0/"/>
+    
+  </entry>
   
   <entry>
     <title>내년 1월 자동 복지, 출생신고만 해도 아동수당</title>
@@ -513,34 +539,6 @@
       <category term="재테크" scheme="https://tuhbm.github.io/tags/%EC%9E%AC%ED%85%8C%ED%81%AC/"/>
     
       <category term="세금" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EA%B8%88/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>미국 금리 4.25%로 인상, 내 대출과 예금은</title>
-    <link href="https://tuhbm.github.io/2026/12/10/fedRateHike425DecemberLoanDepositImpact/"/>
-    <id>https://tuhbm.github.io/2026/12/10/fedRateHike425DecemberLoanDepositImpact/</id>
-    <published>2026-12-10T00:00:00.000Z</published>
-    <updated>2026-12-10T00:00:00.000Z</updated>
-    
-    <summary type="html">
-    
-      연준이 기준금리를 4.00~4.25%로 올리고 내년 추가 인상을 시사했습니다. 한국 기준금리 3.25%와의 격차, 대출 이자가 오를 때의 계산 예시, 지금 확인할 항목을 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
-    
-    
-      <category term="미국" scheme="https://tuhbm.github.io/tags/%EB%AF%B8%EA%B5%AD/"/>
-    
-      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
-    
-      <category term="금리" scheme="https://tuhbm.github.io/tags/%EA%B8%88%EB%A6%AC/"/>
-    
-      <category term="대출" scheme="https://tuhbm.github.io/tags/%EB%8C%80%EC%B6%9C/"/>
     
   </entry>
   
