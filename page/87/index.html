@@ -82,6 +82,114 @@
       <div class="outer">
         <section id="main">
   
+    <article id="post-javascript30secDate" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2019/02/17/javascript30secDate/" class="article-date">
+  <time datetime="2019-02-16T16:38:48.000Z" itemprop="datePublished">2019-02-17</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2019/02/17/javascript30secDate/">번역 - 자바스크립트 코드 30초 시리즈&lt;Date&gt; 1편</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h1 id="Date-코드-30초-시리즈"><a href="#Date-코드-30초-시리즈" class="headerlink" title="[Date]코드 30초 시리즈"></a>[Date]코드 30초 시리즈</h1><p><img src="https://tuhbm.github.io/images/javascript/img-javascript30.png" alt="Javascript 30 seconds"></p>
+<h3 id="개요"><a href="#개요" class="headerlink" title="개요"></a>개요</h3><p>기능을 직접 한땀 한땀 개발하는 것은 개발자로써 매우 중요한 업무입니다.<br>하지만 모든 기능을 미리 만들어 놓고 util함수 처럼 사용한다고 하면 어떨까요?<br>코드 30초만 있다면 빠르게 필요한 기능을 찾아 개발 할 수 있습니다.<br>어떠한 라이브러리도 사용하지않고 오로지 ES6로만 작성되어 있습니다.<br>이제 필요한 코드 찾아 사용하세요.<br>코드 30초 시리즈는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://30secondsofcode.org/index">https://30secondsofcode.org/index</a>를 기반으로 번역 &amp; 정리하였습니다.</p>
+<h2 id="Date편"><a href="#Date편" class="headerlink" title="Date편"></a>Date편</h2><hr>
+<p>###dayOfYear<br><code>Date</code>객체에서 새해로부터 몇번째 날인지 가져옵니다.<br><code>new Date()</code>를 하고 <code>Date.prototype.getFullYear()</code>를 사용하여, 해당 연도의 첫날의 <code>Date</code>객체에서 인자로 받은 <code>date</code>를 뺀 값을 milliseconds로 나누워 결과를 얻습니다.<br><code>Math.floor()</code>으로 결과를 정수로 적절하게 반올림하여 사용하세요.</p>
+<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> dayOfYear = <span class="function"><span class="params">date</span> =&gt;</span> &#123;</span><br><span class="line">  <span class="keyword">return</span> <span class="built_in">Math</span>.floor((date - <span class="keyword">new</span> <span class="built_in">Date</span>(date.getFullYear(), <span class="number">0</span>, <span class="number">0</span>)) / <span class="number">1000</span> / <span class="number">60</span> / <span class="number">60</span> / <span class="number">24</span>); </span><br><span class="line">&#125;</span><br><span class="line"><span class="comment">// EXAMPLES</span></span><br><span class="line">dayOfYear(<span class="keyword">new</span> <span class="built_in">Date</span>()); <span class="comment">// 272</span></span><br></pre></td></tr></table></figure>
+<hr>
+        
+          <p class="article-more-link">
+            <a href="/2019/02/17/javascript30secDate/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2019/02/17/javascript30secDate/" data-id="cmxwhujq300vl2h2v5lkq4dg1" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2019/02/17/javascript30secDate/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/30sec/" rel="tag">30sec</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/date/" rel="tag">date</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/js/" rel="tag">js</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/transform/" rel="tag">transform</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
+    <article id="post-javascript30secArray1" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2019/02/10/javascript30secArray1/" class="article-date">
+  <time datetime="2019-02-09T16:38:48.000Z" itemprop="datePublished">2019-02-10</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2019/02/10/javascript30secArray1/">번역 - 자바스크립트 코드 30초 시리즈&lt;Array&gt; 1편</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h1 id="Array-1편-코드-30초-시리즈"><a href="#Array-1편-코드-30초-시리즈" class="headerlink" title="[Array 1편]코드 30초 시리즈"></a>[Array 1편]코드 30초 시리즈</h1><p><img src="https://tuhbm.github.io/images/javascript/img-javascript30.png" alt="Javascript 30 seconds"></p>
+<h3 id="개요"><a href="#개요" class="headerlink" title="개요"></a>개요</h3><p>기능을 직접 한땀 한땀 개발하는 것은 개발자로써 매우 중요한 업무입니다.<br>하지만 모든 기능을 미리 만들어 놓고 util함수 처럼 사용한다고 하면 어떨까요?<br>코드 30초만 있다면 빠르게 필요한 기능을 찾아 개발 할 수 있습니다.<br>어떠한 라이브러리도 사용하지않고 오로지 ES6로만 작성되어 있습니다.<br>이제 필요한 코드 찾아 사용하세요.<br>코드 30초 시리즈는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://30secondsofcode.org/index">https://30secondsofcode.org/index</a>를 기반으로 번역 &amp; 정리하였습니다.</p>
+<h2 id="Array편"><a href="#Array편" class="headerlink" title="Array편"></a>Array편</h2><hr>
+<h3 id="all"><a href="#all" class="headerlink" title="all"></a>all</h3><p>제공된 조건부 함수가 컬렉션의 모든 요소에 대해 true를 반환하면 true를 반환하고 그렇지 않으면 false를 반환합니다.<br><code>Array.prototype.every()</code>를 사용하여 컬렉션의 모든 요소가 fn에 따라 <code>true</code>를 반환하는지 테스트합니다. 부울을 기본값으로 사용하려면 두 번째 인수 fn을 생략하십시오.</p>
+<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> all = <span class="function">(<span class="params">arr, fn = <span class="built_in">Boolean</span></span>) =&gt;</span> arr.every(fn);</span><br><span class="line"><span class="comment">// EXAMPLES</span></span><br><span class="line">all([<span class="number">4</span>, <span class="number">2</span>, <span class="number">3</span>], <span class="function"><span class="params">x</span> =&gt;</span> x &gt; <span class="number">1</span>); <span class="comment">// true</span></span><br><span class="line">all([<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>]); <span class="comment">// true</span></span><br></pre></td></tr></table></figure>
+<hr>
+        
+          <p class="article-more-link">
+            <a href="/2019/02/10/javascript30secArray1/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2019/02/10/javascript30secArray1/" data-id="cmxwhujq100vf2h2v6c4e49pb" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2019/02/10/javascript30secArray1/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/30sec/" rel="tag">30sec</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/array/" rel="tag">array</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/js/" rel="tag">js</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/transform/" rel="tag">transform</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
     <article id="post-cssArchitecture" class="article article-type-post" itemscope="" itemprop="blogPost">
   <div class="article-meta">
     <a href="/2018/12/09/cssArchitecture/" class="article-date">
@@ -121,7 +229,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/12/09/cssArchitecture/" data-id="cmxvq487p00dos52vb5fkhqyv" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/12/09/cssArchitecture/" data-id="cmxwhujm000du2h2v0e88fo0t" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/12/09/cssArchitecture/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -173,7 +281,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/12/01/javascriptDestructuring/" data-id="cmxvq489m00vos52vezte51bh" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/12/01/javascriptDestructuring/" data-id="cmxwhujq400vs2h2vfnutd741" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/12/01/javascriptDestructuring/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -224,7 +332,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/11/24/async03/" data-id="cmxvq486u003ks52ve4gf480m" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/11/24/async03/" data-id="cmxwhujk1003k2h2vgz5ocfyr" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/11/24/async03/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -280,7 +388,7 @@
       
     </li></ul></div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/11/14/async02/" data-id="cmxvq486u003gs52v55xwf472" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/11/14/async02/" data-id="cmxwhujk0003g2h2vhi9835ne" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/11/14/async02/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -338,7 +446,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/11/05/async01/" data-id="cmxvq486u003cs52vd25v6gur" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/11/05/async01/" data-id="cmxwhujk0003c2h2vfvvq8zpk" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/11/05/async01/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -391,7 +499,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/10/31/cssAlignCenter/" data-id="cmxvq487p00dls52v1brsh6s5" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/10/31/cssAlignCenter/" data-id="cmxwhujm000dq2h2v0uj9f2ro" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/10/31/cssAlignCenter/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -446,7 +554,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/10/30/vue-firebase5/" data-id="cmxvq48g2025ys52vhgj75ukk" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/10/30/vue-firebase5/" data-id="cmxwhuk3c02692h2vcsj37o5k" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/10/30/vue-firebase5/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -500,118 +608,12 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/10/22/vue-firebase4/" data-id="cmxvq48g20261s52v6c7sdekr" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2018/10/22/vue-firebase4/" data-id="cmxwhuk3a02652h2vahqg5mx7" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2018/10/22/vue-firebase4/#disqus_thread" class="article-comment-link">댓글</a>
       
       
   <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/router-link/" rel="tag">router-link</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/tutorial/" rel="tag">tutorial</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue/" rel="tag">vue</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-router/" rel="tag">vue-router</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-js/" rel="tag">vue.js</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-vue-firebase3" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2018/10/20/vue-firebase3/" class="article-date">
-  <time datetime="2018-10-20T05:20:32.000Z" itemprop="datePublished">2018-10-20</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2018/10/20/vue-firebase3/">번역 - Vue 2 + Firebase 인증 시스템을 사용하여 15분 안에 Vue 앱을 만드는 방법 3편</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p>지난 앞선 포스팅에서 <a href="https://tuhbm.github.io/2018/10/20/vue-firebase1/">1편</a>에서는 기본 이론을 알고,<br><a href="https://tuhbm.github.io/2018/10/20/vue-firebase2/">2편</a>에선 컴포넌트를 각각 구성해보고, vue-router에 대한 이론을 알아보았습니다.<br>이제 vue-router를 사용해 컴포넌트간 이동을 진행해보도록 하겠습니다. </p>
-<h2 id="스텝2-컴포넌트에서-컴포넌트의-이동"><a href="#스텝2-컴포넌트에서-컴포넌트의-이동" class="headerlink" title="스텝2 컴포넌트에서 컴포넌트의 이동"></a>스텝2 컴포넌트에서 컴포넌트의 이동</h2><p>우리가 정의한 앱 구조를 살펴보면 Login 컴포넌트에서 SignUp컴포넌트로 이동하고 두 컴포넌트에서 Hello 컴포넌트로 이동할 수 있습니다.<br>어떻게 해야할까요?</p>
-<p>우리는 <em>router-link</em>라는 <em>vue-router</em> 구성 요소를 사용할 것입니다.</p>
-<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">&lt;router-link&gt;는 라우터를 사용하는 앱에서 사용자가 이동하기 위한 구성 요소입니다. 목표 위치는 to라는 prop으로 지정됩니다.</span><br><span class="line">기본적으로 올바른 href로 &lt;a&gt; 태그로 렌더링되지만 tag의 prop으로 구성할 수 있습니다.</span><br><span class="line"></span><br><span class="line">&lt;router-link tag=&quot;li&quot; to=&quot;/foo&quot;&gt;</span><br><span class="line">   &lt;a&gt;/foo&lt;/a&gt;</span><br><span class="line">&lt;/router-link&gt;</span><br><span class="line"></span><br><span class="line">또한 대상 경로가 활성화되어 있으면 링크가 자동으로 활성화된 CSS 클래스를 가져옵니다.</span><br><span class="line"></span><br><span class="line">vue-router 설명서&lt;https://router.vuejs.org/en/api/router-link.html&gt;</span><br></pre></td></tr></table></figure>
-        
-          <p class="article-more-link">
-            <a href="/2018/10/20/vue-firebase3/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/10/20/vue-firebase3/" data-id="cmxvq48g1025us52v5fpb9aml" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2018/10/20/vue-firebase3/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/compontent/" rel="tag">compontent</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/router-link/" rel="tag">router-link</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/to/" rel="tag">to</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/tutorial/" rel="tag">tutorial</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue/" rel="tag">vue</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-router/" rel="tag">vue-router</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-js/" rel="tag">vue.js</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8/" rel="tag">컴포넌트</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-vue-firebase2" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2018/10/20/vue-firebase2/" class="article-date">
-  <time datetime="2018-10-20T05:20:24.000Z" itemprop="datePublished">2018-10-20</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/JavaScript/">JavaScript</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2018/10/20/vue-firebase2/">번역 - Vue 2 + Firebase 인증 시스템을 사용하여 15분 안에 Vue 앱을 만드는 방법 2편</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h2 id="코드-작성하기"><a href="#코드-작성하기" class="headerlink" title="코드 작성하기!"></a>코드 작성하기!</h2><p><a href="https://tuhbm.github.io/2018/10/20/vue-firebase1/">지난 포스팅</a>에서 우리는 vue에 대해 알아보고 실습을 위한 이론 및 프로젝트를 생성해 보았습니다.<br>이번시간에는 코드를 작성하면서 vue-router 실습을 진행해 보겠습니다.</p>
-<h4 id="우리의-미래-App-아키텍처"><a href="#우리의-미래-App-아키텍처" class="headerlink" title="우리의 미래 App 아키텍처"></a>우리의 미래 App 아키텍처</h4><p>우리의 APP은 인증없이 접근 할 수 있는 2개의 View(로그인보기 및 가입보기)와 인증을 통해서만 접근 할 수 있는 1개의 뷰 View (Hello보기)로 총 3개의 View로 구성됩니다.<br><img src="https://tuhbm.github.io/images/vue-firebase/vue-firebase7.png" alt="APP의 View구성"></p>
-<p>로그인이 성공적으로 완료되거나 새 계정을 만든 후에는 앱의 인증 된 부분 Hello의 View로 리다이렉션됩니다.</p>
-<h2 id="스텝1-로그인과-회원가입"><a href="#스텝1-로그인과-회원가입" class="headerlink" title="스텝1. 로그인과 회원가입"></a>스텝1. 로그인과 회원가입</h2><h3 id="1-1-로그인-View"><a href="#1-1-로그인-View" class="headerlink" title="1-1 로그인 View"></a>1-1 로그인 View</h3><p>Login 컴포넌트를 만들어봅시다. src / components 아래에 Login이라는 새로운 Vue 구성 요소를 만듭니다.</p>
-<p>일단 컴포넌트는 단순히 제목, 두 개의 input 필드, 버튼 그리고 간단한 문장으로 구성됩니다.<br><img src="https://tuhbm.github.io/images/vue-firebase/vue-firebase8.png" alt="Login 컴포넌트"></p>
-<p>이제 컴포넌트가 생성되었습니다! 하지만이 새로운 컴포넌트를 우리 앱에 어떻게 보여 줄 수 있을까요?<br>음… 우리는 vue-router를 사용할것입니다. 기억하시나요? 우리는 Vue-cli로 앱을 초기 구성할때 이미 vue-router를 설치했습니다.</p>
-        
-          <p class="article-more-link">
-            <a href="/2018/10/20/vue-firebase2/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2018/10/20/vue-firebase2/" data-id="cmxvq48g0025qs52vawl3fabm" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2018/10/20/vue-firebase2/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/compontent/" rel="tag">compontent</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/history-mode/" rel="tag">history mode</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/to/" rel="tag">to</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/tutorial/" rel="tag">tutorial</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue/" rel="tag">vue</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-router/" rel="tag">vue-router</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/vue-js/" rel="tag">vue.js</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8/" rel="tag">컴포넌트</a></li></ul>
 
     </footer>
   </div>
@@ -765,6 +767,14 @@
       <ul>
         
           <li>
+            <a href="/2026/12/21/autoWelfareJan21ChildAllowanceBirthReport/">내년 1월 자동 복지, 출생신고만 해도 아동수당</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/21/seniorJobs2027ApplyDeadlineDec24/">노인일자리 12월 24일 신청 마감, 월 29만원 조건</a>
+          </li>
+        
+          <li>
             <a href="/2026/12/18/cultureNuriCardDec31Expiry2026/">문화누리카드 12월 31일 소멸, 잔액 쓰는 법</a>
           </li>
         
@@ -774,14 +784,6 @@
         
           <li>
             <a href="/2026/12/17/childFeverHomeCareEmergencyGuide/">아이 열날 때 대처법, 해열제 용량과 응급실</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/17/carTaxSecondHalfDueDec31Calculation2026/">자동차세 12월 31일 마감, 내 세금 계산법</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/17/earnedIncomeTaxCreditFirstHalf2026Dec17/">근로장려금 상반기분 12월 17일 지급, 확인법</a>
           </li>
         
       </ul>

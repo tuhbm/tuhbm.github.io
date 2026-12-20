@@ -82,6 +82,112 @@
       <div class="outer">
         <section id="main">
   
+    <article id="post-svgToPngResvg" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2026/10/30/svgToPngResvg/" class="article-date">
+  <time datetime="2026-10-30T00:19:00.000Z" itemprop="datePublished">2026-10-30</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/%EA%B8%B0%ED%83%80/">기타</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2026/10/30/svgToPngResvg/">블로그 대표 이미지를 SVG로 만들고 resvg로 PNG 변환하기 (한글 폰트와 삽질 기록)</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h2 id="왜-SVG로-만들었나"><a href="#왜-SVG로-만들었나" class="headerlink" title="왜 SVG로 만들었나"></a>왜 SVG로 만들었나</h2><p>글마다 대표 이미지를 붙이고 싶었다. 디자인 툴을 열어서 하나씩 만들면 하루에 여러 편 올리는 속도를 못 따라간다. 그래서 틀을 코드로 만들고 숫자와 문구만 바꿔 끼우는 방식으로 갔다. SVG는 텍스트 파일이라 코드로 찍어내기 좋고, 마지막에 PNG로만 바꾸면 어디서든 열린다.</p>
+<p>흐름은 단순하다. 문구를 담은 JSON을 읽어서 SVG를 만들고, 그걸 PNG로 변환해 <code>source/images</code>에 둔다.</p>
+        
+          <p class="article-more-link">
+            <a href="/2026/10/30/svgToPngResvg/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2026/10/30/svgToPngResvg/" data-id="cmxwhuk0701x12h2vaqol9pox" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2026/10/30/svgToPngResvg/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Node-js/" rel="tag">Node.js</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/SVG/" rel="tag">SVG</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/resvg/" rel="tag">resvg</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%9E%90%EB%8F%99%ED%99%94/" rel="tag">이미지자동화</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%ED%95%9C%EA%B8%80%ED%8F%B0%ED%8A%B8/" rel="tag">한글폰트</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
+    <article id="post-markdownBoldBroken" class="article article-type-post" itemscope="" itemprop="blogPost">
+  <div class="article-meta">
+    <a href="/2026/10/30/markdownBoldBroken/" class="article-date">
+  <time datetime="2026-10-30T00:18:00.000Z" itemprop="datePublished">2026-10-30</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/">코드</a>►<a class="article-category-link" href="/categories/%EC%BD%94%EB%93%9C/%EA%B8%B0%ED%83%80/">기타</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2026/10/30/markdownBoldBroken/">마크다운 볼드(**)가 그대로 노출될 때, 원인은 한글 조사였다</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <h2 id="별표가-화면에-그대로-보인다"><a href="#별표가-화면에-그대로-보인다" class="headerlink" title="별표가 화면에 그대로 보인다"></a>별표가 화면에 그대로 보인다</h2><p>블로그 글을 올리고 나서 확인하는데 이상한 데가 있었다. 분명 굵게 쓴 부분인데 화면에는 이렇게 나왔다.</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">금리가 **9%**로 확정됐다</span><br></pre></td></tr></table></figure>
+
+<p>볼드가 적용되지 않고 별표 네 개가 글자 그대로 남아 있었다. 같은 글의 다른 볼드는 멀쩡해서 더 헷갈렸다. 비교해 보니 깨진 곳에는 공통점이 있었다.</p>
+<ul>
+<li>닫는 <code>**</code> 바로 앞이 <code>%</code>, 따옴표, 괄호 같은 <strong>문장부호</strong>이고</li>
+<li>바로 뒤에 <code>로</code>, <code>를</code>, <code>이</code> 같은 <strong>한글 조사</strong>가 붙어 있었다</li>
+</ul>
+        
+          <p class="article-more-link">
+            <a href="/2026/10/30/markdownBoldBroken/#more">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://tuhbm.github.io/2026/10/30/markdownBoldBroken/" data-id="cmxwhujs1015b2h2vgnzleofk" class="article-share-link">공유</a>
+      
+        <a href="https://tuhbm.github.io/2026/10/30/markdownBoldBroken/#disqus_thread" class="article-comment-link">댓글</a>
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/CommonMark/" rel="tag">CommonMark</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Hexo/" rel="tag">Hexo</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/marked/" rel="tag">marked</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4/" rel="tag">마크다운</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B3%BC%EB%93%9C/" rel="tag">볼드</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+  
     <article id="post-hexoYamlFrontMatterPitfalls" class="article article-type-post" itemscope="" itemprop="blogPost">
   <div class="article-meta">
     <a href="/2026/10/30/hexoYamlFrontMatterPitfalls/" class="article-date">
@@ -121,7 +227,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/hexoYamlFrontMatterPitfalls/" data-id="cmxvq488l00nys52v40px99ku" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/hexoYamlFrontMatterPitfalls/" data-id="cmxwhujo200o12h2vgi8v5swe" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/hexoYamlFrontMatterPitfalls/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -171,7 +277,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/sitemapLastmodFix/" data-id="cmxvq48e001sks52va99ve716" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/sitemapLastmodFix/" data-id="cmxwhujyy01sp2h2ve45ahmih" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/sitemapLastmodFix/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -220,7 +326,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/hexoScheduledPublish/" data-id="cmxvq488k00nrs52vgs4pds5t" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/hexoScheduledPublish/" data-id="cmxwhujo000nu2h2vf0hucn5j" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/hexoScheduledPublish/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -274,7 +380,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/iphoneDuoDefects/" data-id="cmxvq489000rys52v57l56fm1" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/iphoneDuoDefects/" data-id="cmxwhujp000s22h2v022o90pk" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/iphoneDuoDefects/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -328,7 +434,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/gyeongbokgungAdmissionDebate/" data-id="cmxvq488g00mhs52v3e72g2yo" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/gyeongbokgungAdmissionDebate/" data-id="cmxwhujns00ml2h2v816m2wad" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/gyeongbokgungAdmissionDebate/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -382,7 +488,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/nvidiaChinaSpyReport/" data-id="cmxvq48bo01ccs52v1a6sabin" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/nvidiaChinaSpyReport/" data-id="cmxwhujtx01ci2h2v1vmj2dle" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/nvidiaChinaSpyReport/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -436,7 +542,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/fedHoldAlphabetEarnings/" data-id="cmxvq488300i7s52v5wuc263p" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/fedHoldAlphabetEarnings/" data-id="cmxwhujmw00ia2h2vbijnb7j4" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/fedHoldAlphabetEarnings/#disqus_thread" class="article-comment-link">댓글</a>
       
@@ -490,120 +596,12 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/ajouHospitalSearchBacklash/" data-id="cmxvq486n001fs52v2t7lgczb" class="article-share-link">공유</a>
+      <a data-url="https://tuhbm.github.io/2026/10/30/ajouHospitalSearchBacklash/" data-id="cmxwhujjk001d2h2v53cg2yfz" class="article-share-link">공유</a>
       
         <a href="https://tuhbm.github.io/2026/10/30/ajouHospitalSearchBacklash/#disqus_thread" class="article-comment-link">댓글</a>
       
       
   <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%86%8C%EC%95%84%EC%9D%91%EA%B8%89/" rel="tag">소아응급</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%95%84%EC%A3%BC%EB%8C%80%EB%B3%91%EC%9B%90/" rel="tag">아주대병원</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%95%95%EC%88%98%EC%88%98%EC%83%89/" rel="tag">압수수색</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%9D%98%EB%A3%8C%EC%82%AC%EA%B3%A0/" rel="tag">의료사고</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%9D%98%EB%A3%8C%EC%A7%84/" rel="tag">의료진</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-industrialOutputTripleRise" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2026/10/30/industrialOutputTripleRise/" class="article-date">
-  <time datetime="2026-10-30T00:04:00.000Z" itemprop="datePublished">2026-10-30</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/">브리핑</a>►<a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/">경제</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2026/10/30/industrialOutputTripleRise/">9월 산업활동 석 달 만에 생산·소비·투자 &#39;트리플 증가&#39; — 전산업 생산 15년 6개월 만에 최대 폭 증가</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p><img src="https://tuhbm.github.io/images/normal/industrialOutputTripleRise.png" alt="산업활동동향 트리플 증가를 나타낸 이미지"></p>
-<h2 id="한눈에-요약"><a href="#한눈에-요약" class="headerlink" title="한눈에 요약"></a>한눈에 요약</h2><ul>
-<li><strong>무슨 일?</strong> 국가데이터처가 10월 30일 발표한 2026년 9월 산업활동동향에서 국내 생산·소비·투자가 3개월 만에 ‘트리플 증가’를 기록했습니다. 전산업 생산은 전월 대비 3.0% 늘어 2011년 3월 이후 15년 6개월 만에 가장 큰 증가 폭입니다.</li>
-<li><strong>왜 중요?</strong> 반도체와 자동차 호조가 반등을 이끌었고 제조업 생산은 9.9% 늘어 17년 7개월 만에 최대 증가 폭을 기록했습니다.</li>
-<li><strong>유의점</strong>: 자동차 생산은 전월 파업·여름휴가에 따른 기저효과도 작용했고, 동행지수는 올랐지만 선행지수는 하락했습니다.</li>
-</ul>
-        
-          <p class="article-more-link">
-            <a href="/2026/10/30/industrialOutputTripleRise/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/industrialOutputTripleRise/" data-id="cmxvq488w00r5s52v9rzl6e2d" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2026/10/30/industrialOutputTripleRise/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B0%98%EB%8F%84%EC%B2%B4/" rel="tag">반도체</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%82%B0%EC%97%85%ED%99%9C%EB%8F%99%EB%8F%99%ED%96%A5/" rel="tag">산업활동동향</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%83%9D%EC%82%B0/" rel="tag">생산</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%86%8C%EB%B9%84/" rel="tag">소비</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%9E%90%EB%8F%99%EC%B0%A8/" rel="tag">자동차</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-    <article id="post-seoulAptPrice90Weeks" class="article article-type-post" itemscope="" itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2026/10/30/seoulAptPrice90Weeks/" class="article-date">
-  <time datetime="2026-10-30T00:03:00.000Z" itemprop="datePublished">2026-10-30</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/">브리핑</a>►<a class="article-category-link" href="/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/">경제</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2026/10/30/seoulAptPrice90Weeks/">서울 아파트값 90주 연속 상승, 신규택지 7만 6700가구에 서울은 1000가구뿐 — 풍선효과 우려</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p><img src="https://tuhbm.github.io/images/normal/seoulAptPrice90Weeks.png" alt="서울 아파트값 상승을 나타낸 이미지"></p>
-<h2 id="한눈에-요약"><a href="#한눈에-요약" class="headerlink" title="한눈에 요약"></a>한눈에 요약</h2><ul>
-<li><strong>무슨 일?</strong> 주간 아파트 가격 동향에서 서울 아파트값이 90주 연속 올랐고, 정부는 29일 신규 주택공급 후보지를 발표했습니다. YTN 방송에서 주원 현대경제연구원 연구본부장이 시장 상황과 대책을 설명했습니다.</li>
-<li><strong>왜 중요?</strong> 이번 공급 대책은 6곳 7만 6700가구인데 서울은 강서구 염창동 1000가구뿐이고 나머지 7만 5700가구는 경기도입니다.</li>
-<li><strong>핵심 흐름</strong>: 강남구는 낙폭이 커졌지만 성북 주간 0.39%, 서대문 0.36% 등 서울 다른 지역과 경기도 오름폭이 만만치 않고 전셋값 불안도 큽니다.</li>
-</ul>
-        
-          <p class="article-more-link">
-            <a href="/2026/10/30/seoulAptPrice90Weeks/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://tuhbm.github.io/2026/10/30/seoulAptPrice90Weeks/" data-id="cmxvq48de01p0s52ve6e6c45k" class="article-share-link">공유</a>
-      
-        <a href="https://tuhbm.github.io/2026/10/30/seoulAptPrice90Weeks/#disqus_thread" class="article-comment-link">댓글</a>
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EB%B6%80%EB%8F%99%EC%82%B0/" rel="tag">부동산</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%84%9C%EC%9A%B8/" rel="tag">서울</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%8B%A0%EA%B7%9C%ED%83%9D%EC%A7%80/" rel="tag">신규택지</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92/" rel="tag">아파트값</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%EC%A0%84%EC%84%B8/" rel="tag">전세</a></li></ul>
 
     </footer>
   </div>
@@ -757,6 +755,14 @@
       <ul>
         
           <li>
+            <a href="/2026/12/21/autoWelfareJan21ChildAllowanceBirthReport/">내년 1월 자동 복지, 출생신고만 해도 아동수당</a>
+          </li>
+        
+          <li>
+            <a href="/2026/12/21/seniorJobs2027ApplyDeadlineDec24/">노인일자리 12월 24일 신청 마감, 월 29만원 조건</a>
+          </li>
+        
+          <li>
             <a href="/2026/12/18/cultureNuriCardDec31Expiry2026/">문화누리카드 12월 31일 소멸, 잔액 쓰는 법</a>
           </li>
         
@@ -766,14 +772,6 @@
         
           <li>
             <a href="/2026/12/17/childFeverHomeCareEmergencyGuide/">아이 열날 때 대처법, 해열제 용량과 응급실</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/17/carTaxSecondHalfDueDec31Calculation2026/">자동차세 12월 31일 마감, 내 세금 계산법</a>
-          </li>
-        
-          <li>
-            <a href="/2026/12/17/earnedIncomeTaxCreditFirstHalf2026Dec17/">근로장려금 상반기분 12월 17일 지급, 확인법</a>
           </li>
         
       </ul>
