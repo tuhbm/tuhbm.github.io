@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-30T23:35:00.000Z</updated>
+  <updated>2026-12-30T23:40:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,34 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>내일배움카드 2027 달라지는 점, AI 훈련·자부담 면제</title>
+    <link href="https://tuhbm.github.io/2026/12/31/naeilBaeumCard2027AiTrainingChanges/"/>
+    <id>https://tuhbm.github.io/2026/12/31/naeilBaeumCard2027AiTrainingChanges/</id>
+    <published>2026-12-30T23:40:00.000Z</published>
+    <updated>2026-12-30T23:40:00.000Z</updated>
+    
+    <summary type="html">
+    
+      2027년 국민내일배움카드는 AI 캠퍼스 2만 명, K-디지털 크레딧 10만 명으로 늘고 비수도권 훈련비 자부담이 면제됩니다. 특고·플랫폼 노동자 특화훈련, 훈련수당 인상, 신청 방법을 정리했습니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="사회" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%82%AC%ED%9A%8C/"/>
+    
+    
+      <category term="일자리" scheme="https://tuhbm.github.io/tags/%EC%9D%BC%EC%9E%90%EB%A6%AC/"/>
+    
+      <category term="직장인" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%9E%A5%EC%9D%B8/"/>
+    
+      <category term="내일배움카드" scheme="https://tuhbm.github.io/tags/%EB%82%B4%EC%9D%BC%EB%B0%B0%EC%9B%80%EC%B9%B4%EB%93%9C/"/>
+    
+      <category term="직업훈련" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%97%85%ED%9B%88%EB%A0%A8/"/>
+    
+  </entry>
   
   <entry>
     <title>소상공인 정책자금 2027, 이차보전 2%p·신청 일정 정리</title>
@@ -511,32 +539,6 @@
       <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
     
       <category term="재테크" scheme="https://tuhbm.github.io/tags/%EC%9E%AC%ED%85%8C%ED%81%AC/"/>
-    
-      <category term="세금" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EA%B8%88/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>근로장려금 상반기분 12월 17일 지급, 확인법</title>
-    <link href="https://tuhbm.github.io/2026/12/17/earnedIncomeTaxCreditFirstHalf2026Dec17/"/>
-    <id>https://tuhbm.github.io/2026/12/17/earnedIncomeTaxCreditFirstHalf2026Dec17/</id>
-    <published>2026-12-16T23:10:00.000Z</published>
-    <updated>2026-12-16T23:10:00.000Z</updated>
-    
-    <summary type="html">
-    
-      2026년 상반기분 근로장려금은 12월 17일 지급 예정이며 법정 기한은 12월 30일입니다. 지급액 35% 계산법, 입금이 없을 때 확인할 이유, 조회 방법을 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="경제" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EA%B2%BD%EC%A0%9C/"/>
-    
-    
-      <category term="직장인" scheme="https://tuhbm.github.io/tags/%EC%A7%81%EC%9E%A5%EC%9D%B8/"/>
-    
-      <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
     
       <category term="세금" scheme="https://tuhbm.github.io/tags/%EC%84%B8%EA%B8%88/"/>
     
