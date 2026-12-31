@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://tuhbm.github.io/"/>
-  <updated>2026-12-31T01:55:00.000Z</updated>
+  <updated>2026-12-31T02:20:00.000Z</updated>
   <id>https://tuhbm.github.io/</id>
   
   <author>
@@ -15,6 +15,34 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>클로드 듀엣 1편, 먼저 말 거는 AI 비서 소개</title>
+    <link href="https://tuhbm.github.io/2026/12/31/claudeDuetProactiveAgent/"/>
+    <id>https://tuhbm.github.io/2026/12/31/claudeDuetProactiveAgent/</id>
+    <published>2026-12-31T02:20:00.000Z</published>
+    <updated>2026-12-31T02:20:00.000Z</updated>
+    
+    <summary type="html">
+    
+      클로드 듀엣 시리즈 1편입니다. 앤트로픽이 10월 공개한 능동형 AI 비서가 무엇을 하는지, 쓸 수 있는 요금제와 지역, 안전장치, 국내 이용자 수와 한계를 소개합니다.
+    
+    </summary>
+    
+      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
+    
+      <category term="IT과학" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/IT%EA%B3%BC%ED%95%99/"/>
+    
+    
+      <category term="AI" scheme="https://tuhbm.github.io/tags/AI/"/>
+    
+      <category term="앤트로픽" scheme="https://tuhbm.github.io/tags/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD/"/>
+    
+      <category term="AI비서" scheme="https://tuhbm.github.io/tags/AI%EB%B9%84%EC%84%9C/"/>
+    
+      <category term="AI에이전트" scheme="https://tuhbm.github.io/tags/AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/"/>
+    
+  </entry>
   
   <entry>
     <title>2027 정시 원서접수 1월 4일, 달라진 마감·경쟁률 규칙</title>
@@ -515,32 +543,6 @@
       <category term="건강" scheme="https://tuhbm.github.io/tags/%EA%B1%B4%EA%B0%95/"/>
     
       <category term="생활경제" scheme="https://tuhbm.github.io/tags/%EC%83%9D%ED%99%9C%EA%B2%BD%EC%A0%9C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>아이 열날 때 대처법, 해열제 용량과 응급실</title>
-    <link href="https://tuhbm.github.io/2026/12/17/childFeverHomeCareEmergencyGuide/"/>
-    <id>https://tuhbm.github.io/2026/12/17/childFeverHomeCareEmergencyGuide/</id>
-    <published>2026-12-17T00:00:00.000Z</published>
-    <updated>2026-12-17T00:00:00.000Z</updated>
-    
-    <summary type="html">
-    
-      아이가 열이 날 때 바로 119·응급실로 가야 하는 신호, 체중별 해열제 용량과 복용 간격, 열성경련 대처와 하지 말아야 할 행동을 공공기관 안내로 정리했습니다.
-    
-    </summary>
-    
-      <category term="브리핑" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/"/>
-    
-      <category term="생활문화" scheme="https://tuhbm.github.io/categories/%EB%B8%8C%EB%A6%AC%ED%95%91/%EC%83%9D%ED%99%9C%EB%AC%B8%ED%99%94/"/>
-    
-    
-      <category term="안전" scheme="https://tuhbm.github.io/tags/%EC%95%88%EC%A0%84/"/>
-    
-      <category term="육아" scheme="https://tuhbm.github.io/tags/%EC%9C%A1%EC%95%84/"/>
-    
-      <category term="건강" scheme="https://tuhbm.github.io/tags/%EA%B1%B4%EA%B0%95/"/>
     
   </entry>
   
